@@ -1,0 +1,619 @@
+{
+  "source": "https://leapcode.consulting/frameworks/",
+  "stated": {
+    "operating_systems": "13+",
+    "frameworks": "15+",
+    "models": "10+",
+    "building_blocks": "520+"
+  },
+  "items": [
+    {
+      "code": "OS-006",
+      "kind": "operating_system",
+      "name": "321 Leap OS™",
+      "icon": "🎯",
+      "building_blocks": 120,
+      "what_it_does": "The foundation. It sets up how the company is built, then walks it through Setup, 3. Pilot, 2. Standardize and 1. Optimize.",
+      "where_used": "The Systems Leap programme, stages 1 to 4",
+      "works_with": [
+        "UpLeap OS",
+        "Graduation Threshold Framework"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/321-leap-os/"
+    },
+    {
+      "code": "OS-011",
+      "kind": "operating_system",
+      "name": "Brand Intelligence OS™",
+      "icon": "🎨",
+      "building_blocks": 11,
+      "what_it_does": "Watches your brand, your market and your competitors, and flags when the ground moves.",
+      "where_used": "Quarterly brand health reviews.",
+      "works_with": [
+        "Brandlee OS",
+        "Narrativelee OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/brand-intelligence-os/"
+    },
+    {
+      "code": "OS-003",
+      "kind": "operating_system",
+      "name": "Brandlee OS™",
+      "icon": "🎨",
+      "building_blocks": 35,
+      "what_it_does": "Builds the brand from the founder's own story: positioning, voice and design that sound like you.",
+      "where_used": "Brand and positioning work, before offers and content are built.",
+      "works_with": [
+        "Brand Intelligence OS",
+        "Digital Operations OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/brandlee-os/"
+    },
+    {
+      "code": "OS-018",
+      "kind": "operating_system",
+      "name": "Client Delivery OS™ (CDE)",
+      "icon": "💛",
+      "building_blocks": 20,
+      "what_it_does": "Runs the whole service in 1 repeatable path, from first intake to evidence that the work landed.",
+      "where_used": "How a Scalewards™ engagement is delivered",
+      "works_with": [
+        "Shariah Audit Framework",
+        "Tool Mastery & Rollout OS"
+      ],
+      "tags": [
+        "In build"
+      ],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/client-delivery-os/"
+    },
+    {
+      "code": "OS-012",
+      "kind": "operating_system",
+      "name": "Course Engine OS™",
+      "icon": "🫴",
+      "building_blocks": null,
+      "what_it_does": "Turns what your best people know into courses and training your team can take.",
+      "where_used": "Training and course material.",
+      "works_with": [
+        "Wisdom Engine OS",
+        "Narrativelee OS"
+      ],
+      "tags": [
+        "Adapted"
+      ],
+      "adapted_from": "Its lesson design draws on Bloom, Gagné, Backward Design, Cognitive Load Theory and Mastery Learning.",
+      "url": "https://leapcode.consulting/frameworks/course-engine-os/"
+    },
+    {
+      "code": "OS-013",
+      "kind": "operating_system",
+      "name": "Digital Operations OS™",
+      "icon": "💻",
+      "building_blocks": 20,
+      "what_it_does": "Plans your tools, systems and written procedures, so the digital side of the company runs by routine.",
+      "where_used": "Technology Unit work",
+      "works_with": [
+        "Brandlee OS",
+        "Narrativelee OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/digital-operations-os/"
+    },
+    {
+      "code": "OS-005",
+      "kind": "operating_system",
+      "name": "Million Dollar Leap OS™ (MDL OS)",
+      "icon": "⚡",
+      "building_blocks": 48,
+      "what_it_does": "Shapes an offer, the funnel and the first sale, so a customer can say yes to something clear.",
+      "where_used": "Offer and funnel work, with the price checked by Pricing OS",
+      "works_with": [
+        "Brandlee OS",
+        "Narrativelee OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/million-dollar-leap-os/"
+    },
+    {
+      "code": "OS-002",
+      "kind": "operating_system",
+      "name": "Narrativelee OS™ (NRL OS)",
+      "icon": "📣",
+      "building_blocks": 120,
+      "what_it_does": "Turns your story into content that is planned, written and reused, so marketing does not wait on 1 person's energy.",
+      "where_used": "Content and distribution work. Its output feeds the weekly sprint plan.",
+      "works_with": [
+        "Digital Operations OS",
+        "Brandlee OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/narrativelee-os/"
+    },
+    {
+      "code": "OS-008",
+      "kind": "operating_system",
+      "name": "PMO Operating System™ (PMO OS)",
+      "icon": "🎪",
+      "building_blocks": 22,
+      "what_it_does": "Turns plans into weekly sprints with named owners, so work lands instead of sitting in meetings.",
+      "where_used": "Sprint planning and tracking on every engagement",
+      "works_with": [
+        "Brand Intelligence OS",
+        "Course Engine OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/pmo-operating-system/"
+    },
+    {
+      "code": "OS-009",
+      "kind": "operating_system",
+      "name": "Pricing OS™",
+      "icon": "⚡",
+      "building_blocks": 26,
+      "what_it_does": "Sets a price from what customers will pay and how they value the result, then tests it against 5 ethical gates.",
+      "where_used": "Pricing work, including our own price list",
+      "works_with": [
+        "Brandlee OS",
+        "Million Dollar Leap OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/pricing-os/"
+    },
+    {
+      "code": "OS-014",
+      "kind": "operating_system",
+      "name": "Tool Mastery & Rollout OS™",
+      "icon": "💻",
+      "building_blocks": 42,
+      "what_it_does": "Picks the right tool for a job and rolls it out in steps your team can follow.",
+      "where_used": "Technology Unit work, when a new tool arrives",
+      "works_with": [
+        "Tool Instance Design Framework",
+        "Digital Operations OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/tool-mastery-rollout-os/"
+    },
+    {
+      "code": "OS-007",
+      "kind": "operating_system",
+      "name": "UpLeap OS™ (Scale Operating System)",
+      "icon": "🎯",
+      "building_blocks": 47,
+      "what_it_does": "Takes a company that already runs on systems and grows it on 4 fronts: revenue, distribution, team and brand.",
+      "where_used": "Stage 5 of the programme, UpLeap (Scale)",
+      "works_with": [
+        "Brandlee OS",
+        "321 Leap OS"
+      ],
+      "tags": [
+        "Adapted"
+      ],
+      "adapted_from": "Draws on operators including Hormozi, Tzuo, Campbell, Balfour and Hoffman.",
+      "url": "https://leapcode.consulting/frameworks/upleap-os/"
+    },
+    {
+      "code": "OS-010",
+      "kind": "operating_system",
+      "name": "Wisdom Engine OS™",
+      "icon": "🦉",
+      "building_blocks": 16,
+      "what_it_does": "Reads books, notes and your own know-how and turns them into frameworks other people can use.",
+      "where_used": "Behind the other systems: it is where a new framework starts.",
+      "works_with": [
+        "Brand Intelligence OS",
+        "Course Engine OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/wisdom-engine-os/"
+    },
+    {
+      "code": "F-011",
+      "kind": "framework",
+      "name": "11x Impactful Growth Brand Strategy Framework™",
+      "icon": "🏷️",
+      "building_blocks": 17,
+      "what_it_does": "A 13-step path from foundation to brand story, built on 9 proven sources.",
+      "where_used": "Brand strategy work in Brandlee OS.",
+      "works_with": [
+        "Brandlee OS",
+        "321 Leap OS"
+      ],
+      "tags": [
+        "Adapted"
+      ],
+      "adapted_from": "Brings together Skok, Miller (StoryBrand), Häusel, Dunford, Jung with Mark and Pearson, and Ries.",
+      "url": "https://leapcode.consulting/frameworks/11x-impactful-growth-brand-strategy-framework/"
+    },
+    {
+      "code": "F-005",
+      "kind": "framework",
+      "name": "5-Gate Pricing Audit Framework™",
+      "icon": "⚡",
+      "building_blocks": null,
+      "what_it_does": "Tests a price against 5 ethical gates before it reaches a customer. Ours too.",
+      "where_used": "Our own price list, and each client's pricing",
+      "works_with": [
+        "Pricing OS",
+        "Brandlee OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/5-gate-pricing-audit-framework/"
+    },
+    {
+      "code": "F-024",
+      "kind": "framework",
+      "name": "BSC LEAP Framework™",
+      "icon": "🎚️",
+      "building_blocks": 4,
+      "what_it_does": "Looks at a company through 4 balanced viewports, so none grows at another's cost.",
+      "where_used": "Reading any company or plan; it also sets the colours of the Scalewards™ map",
+      "works_with": [],
+      "tags": [
+        "Adapted"
+      ],
+      "adapted_from": "Adapted from the Balanced Scorecard (Kaplan and Norton).",
+      "url": "https://leapcode.consulting/frameworks/../bsc-leap/"
+    },
+    {
+      "code": "F-027",
+      "kind": "framework",
+      "name": "Cascade Model™ (ALAC)",
+      "icon": "🌊",
+      "building_blocks": 4,
+      "what_it_does": "The path a learner walks from first awareness to a community built on tested action.",
+      "where_used": "How we order learning and content.",
+      "works_with": [],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/cascade-model-alac/"
+    },
+    {
+      "code": "F-009",
+      "kind": "framework",
+      "name": "Faceted Assessment Framework™",
+      "icon": "👓",
+      "building_blocks": null,
+      "what_it_does": "Scores something with many parts, such as a company, without letting 1 strong area hide a weak one.",
+      "where_used": "Behind our checks and audits",
+      "works_with": [
+        "Dual-Layer Composite Scoring Model",
+        "Vision Calibration Model"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/faceted-assessment-framework/"
+    },
+    {
+      "code": "F-006",
+      "kind": "framework",
+      "name": "Fact-Check Framework",
+      "icon": "🕵️",
+      "building_blocks": 11,
+      "what_it_does": "11 steps to test a claim before you repeat it.",
+      "where_used": "Checking claims before they go into copy or a proposal.",
+      "works_with": [
+        "Brand Intelligence OS"
+      ],
+      "tags": [
+        "Adapted"
+      ],
+      "adapted_from": "Combines SIFT, the CRAAP test and the Stanford lateral-reading method.",
+      "url": "https://leapcode.consulting/frameworks/fact-check-framework/"
+    },
+    {
+      "code": "F-026",
+      "kind": "framework",
+      "name": "Flow Gears Framework™",
+      "icon": "⚙️",
+      "building_blocks": 19,
+      "what_it_does": "Describes how 1 person handles work in 4 gears: capture, plan, do, review.",
+      "where_used": "Personal work habits inside 321 Leap™ OS.",
+      "works_with": [
+        "SOCIETY™ (Trajectories Framework)"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/../flow-gears/"
+    },
+    {
+      "code": "F-004",
+      "kind": "framework",
+      "name": "Graduation Threshold Framework™",
+      "icon": "🎓",
+      "building_blocks": 5,
+      "what_it_does": "5 checks a company passes before it moves from the foundation stages to scale.",
+      "where_used": "The gate between 321 Leap™ and UpLeap (Scale)",
+      "works_with": [
+        "UpLeap OS",
+        "321 Leap OS"
+      ],
+      "tags": [
+        "Adapted"
+      ],
+      "adapted_from": "Its financial check draws on Hormozi and Campbell.",
+      "url": "https://leapcode.consulting/frameworks/graduation-threshold-framework/"
+    },
+    {
+      "code": "F-010",
+      "kind": "framework",
+      "name": "Pre-Assessment Intelligence Framework™",
+      "icon": "🧬",
+      "building_blocks": 4,
+      "what_it_does": "Uses what you already know about yourself, from other tests, to sharpen the starting picture.",
+      "where_used": "Intake, before an audit begins.",
+      "works_with": [
+        "Faceted Assessment Framework",
+        "Dual-Layer Composite Scoring Model"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/pre-assessment-intelligence-framework/"
+    },
+    {
+      "code": "F-012",
+      "kind": "framework",
+      "name": "Shariah Audit Framework™",
+      "icon": "👓",
+      "building_blocks": null,
+      "what_it_does": "Reads contracts and financing terms through an Islamic ethics lens. It flags exposure; it issues no rulings.",
+      "where_used": "Ethics review inside the programme",
+      "works_with": [
+        "5-Gate Pricing Audit Framework",
+        "Brandlee OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/shariah-audit-framework/"
+    },
+    {
+      "code": "F-025",
+      "kind": "framework",
+      "name": "SOCIETY™ (Trajectories Framework)",
+      "icon": "🌀",
+      "building_blocks": 10,
+      "what_it_does": "Names the 7 stages a company matures through, so each kind of help is sized to the stage.",
+      "where_used": "The stage map in the programme",
+      "works_with": [
+        "Flow Gears Framework"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/../society/"
+    },
+    {
+      "code": "F-023",
+      "kind": "framework",
+      "name": "Strategy Cascade Framework™",
+      "icon": "♜",
+      "building_blocks": 5,
+      "what_it_does": "Connects every task to a strategic goal through 5 levels, so no one is busy for its own sake.",
+      "where_used": "The 3-Year GPS Engine",
+      "works_with": [],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/strategy-cascade-framework/"
+    },
+    {
+      "code": "F-016",
+      "kind": "framework",
+      "name": "Tool Instance Design Framework™",
+      "icon": "🛠️",
+      "building_blocks": 7,
+      "what_it_does": "7 steps to set a tool up so it fits how your team really works.",
+      "where_used": "Tool set-up in Tool Mastery & Rollout OS.",
+      "works_with": [
+        "Tool Mastery & Rollout OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/tool-instance-design-framework/"
+    },
+    {
+      "code": "F-018",
+      "kind": "framework",
+      "name": "Venture Validation Engine (VVE)",
+      "icon": "🧪",
+      "building_blocks": 32,
+      "what_it_does": "Takes an idea, an offer or a new channel to evidence, step by step. When customer proof is missing, the answer is the next test.",
+      "where_used": "Checking a new offer before the company builds it.",
+      "works_with": [
+        "321 Leap OS",
+        "UpLeap OS"
+      ],
+      "tags": [
+        "Adapted"
+      ],
+      "adapted_from": "Derived from the Founder Institute sprint canon.",
+      "url": "https://leapcode.consulting/frameworks/venture-validation-engine/"
+    },
+    {
+      "code": "F-031",
+      "kind": "framework",
+      "name": "Voice DNA & Tone Architecture™",
+      "icon": "🗯️",
+      "building_blocks": 8,
+      "what_it_does": "Fixes your brand's voice 1×, then lets the tone change by context.",
+      "where_used": "Brand and content work.",
+      "works_with": [
+        "Brandlee OS"
+      ],
+      "tags": [
+        "In build"
+      ],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/voice-dna-tone-architecture/"
+    },
+    {
+      "code": "M-001",
+      "kind": "model",
+      "name": "Archetype-Operator-Maqasid Mapping Table™",
+      "icon": "🎭",
+      "building_blocks": 3,
+      "what_it_does": "Links a brand's character to the sources it borrows from and the purpose it serves.",
+      "where_used": "Brand positioning in Brandlee OS.",
+      "works_with": [
+        "11x Impactful Growth Brand Strategy Framework"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/archetype-operator-maqasid-mapping-table/"
+    },
+    {
+      "code": "M-003",
+      "kind": "model",
+      "name": "Content Flywheel Model™ (8-step)",
+      "icon": "🎡",
+      "building_blocks": 8,
+      "what_it_does": "8 steps that turn 1 strong piece into many, then feed the results back in.",
+      "where_used": "Content work in Narrativelee OS.",
+      "works_with": [],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/content-flywheel-model/"
+    },
+    {
+      "code": "M-012",
+      "kind": "model",
+      "name": "Copy & Hooks Library",
+      "icon": "📚",
+      "building_blocks": 78,
+      "what_it_does": "A counted library of hooks, headlines and calls to action, sorted by what each does for the reader.",
+      "where_used": "Copy in Narrativelee OS and Million Dollar Leap OS.",
+      "works_with": [],
+      "tags": [
+        "Adapted"
+      ],
+      "adapted_from": "Its awareness levels follow Schwartz.",
+      "url": "https://leapcode.consulting/frameworks/copy-hooks-library/"
+    },
+    {
+      "code": "M-007",
+      "kind": "model",
+      "name": "Dual-Layer Composite Scoring Model™",
+      "icon": "👓",
+      "building_blocks": null,
+      "what_it_does": "Mixes what you say about your company with what the evidence shows, weighted by how well you read yourself.",
+      "where_used": "Scoring in our checks and audits.",
+      "works_with": [
+        "Self-Awareness Calibration Model",
+        "Faceted Assessment Framework"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/dual-layer-composite-scoring-model/"
+    },
+    {
+      "code": "M-016",
+      "kind": "model",
+      "name": "Narrative Device Taxonomy",
+      "icon": "🎭",
+      "building_blocks": 75,
+      "what_it_does": "Names every storytelling device, so a writer picks one on purpose.",
+      "where_used": "Content work in Narrativelee OS.",
+      "works_with": [
+        "Narrativelee OS"
+      ],
+      "tags": [
+        "In build"
+      ],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/narrative-device-taxonomy/"
+    },
+    {
+      "code": "M-008",
+      "kind": "model",
+      "name": "Self-Awareness Calibration Model™",
+      "icon": "🪞",
+      "building_blocks": 10,
+      "what_it_does": "A short set of questions that shows how closely your own view matches the facts.",
+      "where_used": "Before an audit starts.",
+      "works_with": [
+        "Dual-Layer Composite Scoring Model",
+        "Self-Perception Pattern Model"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/self-awareness-calibration-model/"
+    },
+    {
+      "code": "M-010",
+      "kind": "model",
+      "name": "Self-Perception Pattern Model™",
+      "icon": "👓",
+      "building_blocks": null,
+      "what_it_does": "Shows whether you tend to rate yourself high, low or about right.",
+      "where_used": "Audit feedback.",
+      "works_with": [
+        "Dual-Layer Composite Scoring Model",
+        "Self-Awareness Calibration Model"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/self-perception-pattern-model/"
+    },
+    {
+      "code": "M-017",
+      "kind": "model",
+      "name": "Strategic Discovery Brief Model™",
+      "icon": "🎨",
+      "building_blocks": null,
+      "what_it_does": "Captures the founder's story and goals once, so every later step starts from them.",
+      "where_used": "The first step of brand, offer and 321 Leap™ work.",
+      "works_with": [
+        "321 Leap OS",
+        "11x Impactful Growth Brand Strategy Framework"
+      ],
+      "tags": [
+        "In build"
+      ],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/strategic-discovery-brief-model/"
+    },
+    {
+      "code": "M-009",
+      "kind": "model",
+      "name": "Vision Calibration Model™",
+      "icon": "🔭",
+      "building_blocks": 13,
+      "what_it_does": "Tests a target: is the Desired Reality (Vision) clear, and is the leap from your Current Reality (Now) one you can make?",
+      "where_used": "The roadmap and target setting",
+      "works_with": [
+        "Faceted Assessment Framework"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/vision-calibration-model/"
+    },
+    {
+      "code": "M-004",
+      "kind": "model",
+      "name": "Willingness-to-Pay (WTP) Calibration Model™",
+      "icon": "🏷️",
+      "building_blocks": 9,
+      "what_it_does": "Finds the price band customers accept, from too cheap to too dear.",
+      "where_used": "Pricing work in Pricing OS",
+      "works_with": [
+        "Pricing OS"
+      ],
+      "tags": [],
+      "adapted_from": "",
+      "url": "https://leapcode.consulting/frameworks/willingness-to-pay-calibration-model/"
+    }
+  ]
+}

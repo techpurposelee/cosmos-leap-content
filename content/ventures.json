@@ -1,0 +1,8 @@
+{
+  "_about": "Ventures shown on every site. Hand-edited here; each site renders them in its own design.",
+  "items": [
+    {"slug": "leapcode", "name": "LeapCode", "url": "https://leapcode.consulting/", "line": "For founders and their businesses: operating systems and engines installed into the company."},
+    {"slug": "purposelee", "name": "Purposelee", "url": "", "line": "For learning and growing as an individual."},
+    {"slug": "scalewards", "name": "Scalewards", "url": "https://scale.leapcode.consulting/", "line": "An agentic AI tool for founders: it audits the business, diagnoses what blocks scaling and helps solve each bottleneck."}
+  ]
+}
