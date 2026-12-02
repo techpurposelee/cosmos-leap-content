@@ -1,6 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-11-25T16:14:44Z",
+ "card_spec": "card-spec.md",
+ "generated": "2026-12-02T05:18:11Z",
  "rule": "public catalogue: only items described publicly are counted",
  "source": "https://leapcode.consulting/frameworks/",
  "counts": {
@@ -36,7 +37,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/321-leap-os/"
+   "url": "https://leapcode.consulting/frameworks/321-leap-os/",
+   "status": "Live",
+   "story": "A company needs a foundation before it can scale. 321 Leap OS sets up how the company is built, then walks it through Setup, Pilot, Standardize and Optimize.",
+   "story_status": "draft",
+   "cover": "covers/OS-006.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "OS-011",
@@ -52,7 +58,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/brand-intelligence-os/"
+   "url": "https://leapcode.consulting/frameworks/brand-intelligence-os/",
+   "status": "Live",
+   "story": "Audience language drifts and competitors move. Brand Intelligence OS watches your brand, your market and your competitors, and flags when the ground moves. Each quarter ends with a brand-health review.",
+   "story_status": "draft",
+   "cover": "covers/OS-011.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "OS-003",
@@ -68,7 +79,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/brandlee-os/"
+   "url": "https://leapcode.consulting/frameworks/brandlee-os/",
+   "status": "Live",
+   "story": "Brandlee OS builds the brand from the founder's own story. Positioning, voice and design come out sounding like you.",
+   "story_status": "draft",
+   "cover": "covers/OS-003.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "OS-018",
@@ -86,7 +102,12 @@
     "In build"
    ],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/client-delivery-os/"
+   "url": "https://leapcode.consulting/frameworks/client-delivery-os/",
+   "status": "In Build",
+   "story": "Client Delivery OS runs the whole service in 1 repeatable path. It starts at first intake and ends with evidence that the work landed.",
+   "story_status": "draft",
+   "cover": "covers/OS-018.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "OS-012",
@@ -104,7 +125,12 @@
     "Adapted"
    ],
    "adapted_from": "Its lesson design draws on Bloom, Gagné, Backward Design, Cognitive Load Theory and Mastery Learning.",
-   "url": "https://leapcode.consulting/frameworks/course-engine-os/"
+   "url": "https://leapcode.consulting/frameworks/course-engine-os/",
+   "status": "Live",
+   "story": "Course Engine OS turns what your experts know into courses and training your team can take.",
+   "story_status": "draft",
+   "cover": "covers/OS-012.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "OS-013",
@@ -120,7 +146,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/digital-operations-os/"
+   "url": "https://leapcode.consulting/frameworks/digital-operations-os/",
+   "status": "Live",
+   "story": "Digital Operations OS plans your tools, systems and written procedures. The result: the digital side of the company runs by routine.",
+   "story_status": "draft",
+   "cover": "covers/OS-013.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "OS-005",
@@ -136,7 +167,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/million-dollar-leap-os/"
+   "url": "https://leapcode.consulting/frameworks/million-dollar-leap-os/",
+   "status": "Live",
+   "story": "Million Dollar Leap OS shapes an offer and the funnel that leads to a sale. The result: a customer can say yes to something clear.",
+   "story_status": "draft",
+   "cover": "covers/OS-005.svg",
+   "accent": "#012D4F"
   },
   {
    "code": "OS-002",
@@ -152,7 +188,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/narrativelee-os/"
+   "url": "https://leapcode.consulting/frameworks/narrativelee-os/",
+   "status": "Live",
+   "story": "Marketing should not wait on 1 person's energy. Narrativelee OS turns your story into content that is planned, written and reused.",
+   "story_status": "draft",
+   "cover": "covers/OS-002.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "OS-008",
@@ -168,7 +209,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/pmo-operating-system/"
+   "url": "https://leapcode.consulting/frameworks/pmo-operating-system/",
+   "status": "Live",
+   "story": "Plans can sit in meetings instead of landing. PMO OS turns them into weekly sprints with named owners, so the work lands.",
+   "story_status": "draft",
+   "cover": "covers/OS-008.svg",
+   "accent": "#2A2939"
   },
   {
    "code": "OS-009",
@@ -184,7 +230,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/pricing-os/"
+   "url": "https://leapcode.consulting/frameworks/pricing-os/",
+   "status": "Live",
+   "story": "Pricing OS sets a price from what customers will pay and how they value the result. Then it tests that price against 5 ethical gates.",
+   "story_status": "draft",
+   "cover": "covers/OS-009.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "OS-014",
@@ -200,7 +251,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/tool-mastery-rollout-os/"
+   "url": "https://leapcode.consulting/frameworks/tool-mastery-rollout-os/",
+   "status": "Live",
+   "story": "Tool Mastery & Rollout OS picks the right tool for a job. Then it rolls the tool out in steps your team can follow.",
+   "story_status": "draft",
+   "cover": "covers/OS-014.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "OS-007",
@@ -218,7 +274,12 @@
     "Adapted"
    ],
    "adapted_from": "Draws on operators including Hormozi, Tzuo, Campbell, Balfour and Hoffman.",
-   "url": "https://leapcode.consulting/frameworks/upleap-os/"
+   "url": "https://leapcode.consulting/frameworks/upleap-os/",
+   "status": "Live",
+   "story": "UpLeap OS starts once the foundation is done, with a company that already runs on systems. It grows that company on 4 fronts: revenue, distribution, team and brand.",
+   "story_status": "draft",
+   "cover": "covers/OS-007.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "OS-010",
@@ -234,7 +295,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/wisdom-engine-os/"
+   "url": "https://leapcode.consulting/frameworks/wisdom-engine-os/",
+   "status": "Live",
+   "story": "Wisdom Engine OS reads books, notes and your own know-how. It turns them into frameworks other people can use.",
+   "story_status": "draft",
+   "cover": "covers/OS-010.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "F-011",
@@ -252,7 +318,12 @@
     "Adapted"
    ],
    "adapted_from": "Brings together Skok, Miller (StoryBrand), Häusel, Dunford, Jung with Mark and Pearson, and Ries.",
-   "url": "https://leapcode.consulting/frameworks/11x-impactful-growth-brand-strategy-framework/"
+   "url": "https://leapcode.consulting/frameworks/11x-impactful-growth-brand-strategy-framework/",
+   "status": "Live",
+   "story": "This framework draws 9 proven sources into 1 brand-strategy method. It runs as a 13-step path from foundation to brand story.",
+   "story_status": "draft",
+   "cover": "covers/F-011.svg",
+   "accent": "#2A2939"
   },
   {
    "code": "F-005",
@@ -268,7 +339,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/5-gate-pricing-audit-framework/"
+   "url": "https://leapcode.consulting/frameworks/5-gate-pricing-audit-framework/",
+   "status": "Live",
+   "story": "The 5-Gate Pricing Audit tests a price against 5 ethical gates before it reaches a customer. We run it on our own prices too.",
+   "story_status": "draft",
+   "cover": "covers/F-005.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "F-024",
@@ -283,7 +359,12 @@
     "Adapted"
    ],
    "adapted_from": "Adapted from the Balanced Scorecard (Kaplan and Norton).",
-   "url": "https://leapcode.consulting/frameworks/../bsc-leap/"
+   "url": "https://leapcode.consulting/frameworks/../bsc-leap/",
+   "status": "Live",
+   "story": "Growing one part of a company can cost another. BSC LEAP looks at a company through 4 balanced viewports, so none grows at another's cost.",
+   "story_status": "draft",
+   "cover": "covers/F-024.svg",
+   "accent": "#322A1F"
   },
   {
    "code": "F-027",
@@ -296,7 +377,12 @@
    "works_with": [],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/cascade-model-alac/"
+   "url": "https://leapcode.consulting/frameworks/cascade-model-alac/",
+   "status": "Live",
+   "story": "The Cascade Model maps the path a learner walks, from first awareness to a community built on tested action. The order of the steps matters.",
+   "story_status": "draft",
+   "cover": "covers/F-027.svg",
+   "accent": "#4D1517"
   },
   {
    "code": "F-009",
@@ -312,7 +398,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/faceted-assessment-framework/"
+   "url": "https://leapcode.consulting/frameworks/faceted-assessment-framework/",
+   "status": "Live",
+   "story": "One strong area can hide a weak one inside a single score. The Faceted Assessment Framework scores something with many parts, such as a company, without letting that happen.",
+   "story_status": "draft",
+   "cover": "covers/F-009.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "F-006",
@@ -329,7 +420,12 @@
     "Adapted"
    ],
    "adapted_from": "Combines SIFT, the CRAAP test and the Stanford lateral-reading method.",
-   "url": "https://leapcode.consulting/frameworks/fact-check-framework/"
+   "url": "https://leapcode.consulting/frameworks/fact-check-framework/",
+   "status": "Live",
+   "story": "The Fact-Check Framework gives 11 steps to test a claim before you repeat it. Each check ends in a verdict on a 6-point scale.",
+   "story_status": "draft",
+   "cover": "covers/F-006.svg",
+   "accent": "#2A2939"
   },
   {
    "code": "F-026",
@@ -344,7 +440,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/../flow-gears/"
+   "url": "https://leapcode.consulting/frameworks/../flow-gears/",
+   "status": "Live",
+   "story": "Flow Gears describes how 1 person handles work in 4 gears: capture, plan, do, review. Each gear has its own sub-gears.",
+   "story_status": "draft",
+   "cover": "covers/F-026.svg",
+   "accent": "#2A2939"
   },
   {
    "code": "F-004",
@@ -362,7 +463,12 @@
     "Adapted"
    ],
    "adapted_from": "Its financial check draws on Hormozi and Campbell.",
-   "url": "https://leapcode.consulting/frameworks/graduation-threshold-framework/"
+   "url": "https://leapcode.consulting/frameworks/graduation-threshold-framework/",
+   "status": "Live",
+   "story": "The Graduation Threshold Framework sets 5 checks a company passes before it moves from the foundation stages to scale. It is the gate between 321 Leap OS and UpLeap OS.",
+   "story_status": "draft",
+   "cover": "covers/F-004.svg",
+   "accent": "#322A1F"
   },
   {
    "code": "F-010",
@@ -378,7 +484,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/pre-assessment-intelligence-framework/"
+   "url": "https://leapcode.consulting/frameworks/pre-assessment-intelligence-framework/",
+   "status": "Live",
+   "story": "Pre-Assessment Intelligence uses what you already know about yourself, from other tests, to sharpen the starting picture. Those results feed the Faceted Assessment Framework.",
+   "story_status": "draft",
+   "cover": "covers/F-010.svg",
+   "accent": "#4D1517"
   },
   {
    "code": "F-012",
@@ -394,7 +505,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/shariah-audit-framework/"
+   "url": "https://leapcode.consulting/frameworks/shariah-audit-framework/",
+   "status": "Live",
+   "story": "Without an Islamic ethics lens, interest and uncertainty in a contract can go unassessed. The Shariah Audit Framework reads contracts and financing terms through that lens. It flags exposure; it issues no rulings.",
+   "story_status": "draft",
+   "cover": "covers/F-012.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "F-025",
@@ -409,7 +525,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/../society/"
+   "url": "https://leapcode.consulting/frameworks/../society/",
+   "status": "Live",
+   "story": "SOCIETY names the 7 stages a company matures through. Each kind of help is then sized to the stage.",
+   "story_status": "draft",
+   "cover": "covers/F-025.svg",
+   "accent": "#4D1517"
   },
   {
    "code": "F-023",
@@ -422,7 +543,12 @@
    "works_with": [],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/strategy-cascade-framework/"
+   "url": "https://leapcode.consulting/frameworks/strategy-cascade-framework/",
+   "status": "Live",
+   "story": "Busy work can lose sight of strategy. The Strategy Cascade Framework connects every task to a strategic goal through 5 levels, so no one is busy for its own sake.",
+   "story_status": "draft",
+   "cover": "covers/F-023.svg",
+   "accent": "#2A2939"
   },
   {
    "code": "F-016",
@@ -437,7 +563,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/tool-instance-design-framework/"
+   "url": "https://leapcode.consulting/frameworks/tool-instance-design-framework/",
+   "status": "Live",
+   "story": "Setting up a tool needs repeatable steps, not just a goal. The Tool Instance Design Framework gives 7 steps to set a tool up so it fits how your team really works.",
+   "story_status": "draft",
+   "cover": "covers/F-016.svg",
+   "accent": "#2A2939"
   },
   {
    "code": "F-018",
@@ -455,7 +586,12 @@
     "Adapted"
    ],
    "adapted_from": "Derived from the Founder Institute sprint canon.",
-   "url": "https://leapcode.consulting/frameworks/venture-validation-engine/"
+   "url": "https://leapcode.consulting/frameworks/venture-validation-engine/",
+   "status": "Live",
+   "story": "The Venture Validation Engine takes an idea, an offer or a new channel to evidence, step by step. When customer proof is missing, the answer is the next test, not a guess.",
+   "story_status": "draft",
+   "cover": "covers/F-018.svg",
+   "accent": "#001E15"
   },
   {
    "code": "F-031",
@@ -472,7 +608,12 @@
     "In build"
    ],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/voice-dna-tone-architecture/"
+   "url": "https://leapcode.consulting/frameworks/voice-dna-tone-architecture/",
+   "status": "In Build",
+   "story": "When brand voice is described loosely, it gets worked out again each time. Voice DNA & Tone Architecture fixes your brand's voice once, then lets the tone change by context.",
+   "story_status": "draft",
+   "cover": "covers/F-031.svg",
+   "accent": "#2A2939"
   },
   {
    "code": "M-001",
@@ -487,7 +628,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/archetype-operator-maqasid-mapping-table/"
+   "url": "https://leapcode.consulting/frameworks/archetype-operator-maqasid-mapping-table/",
+   "status": "Live",
+   "story": "The Archetype-Operator-Maqasid Mapping Table links a brand's character to the sources it borrows from and the purpose it serves. It is the single reference for character-led brand, content and pricing decisions.",
+   "story_status": "draft",
+   "cover": "covers/M-001.svg",
+   "accent": "#322A1F"
   },
   {
    "code": "M-003",
@@ -500,7 +646,12 @@
    "works_with": [],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/content-flywheel-model/"
+   "url": "https://leapcode.consulting/frameworks/content-flywheel-model/",
+   "status": "Live",
+   "story": "The Content Flywheel Model stops one-and-done content. Its 8 steps turn 1 strong piece into many, then feed the results back in.",
+   "story_status": "draft",
+   "cover": "covers/M-003.svg",
+   "accent": "#013427"
   },
   {
    "code": "M-012",
@@ -515,7 +666,12 @@
     "Adapted"
    ],
    "adapted_from": "Its awareness levels follow Schwartz.",
-   "url": "https://leapcode.consulting/frameworks/copy-hooks-library/"
+   "url": "https://leapcode.consulting/frameworks/copy-hooks-library/",
+   "status": "Live",
+   "story": "The Copy & Hooks Library is a counted library of hooks, headlines and calls to action, sorted by what each does for the reader. Each piece is matched to the offer tier.",
+   "story_status": "draft",
+   "cover": "covers/M-012.svg",
+   "accent": "#001E15"
   },
   {
    "code": "M-007",
@@ -531,7 +687,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/dual-layer-composite-scoring-model/"
+   "url": "https://leapcode.consulting/frameworks/dual-layer-composite-scoring-model/",
+   "status": "Live",
+   "story": "The Dual-Layer Composite Scoring Model mixes what you say about your company with what the evidence shows. The mix is weighted by how well you read yourself.",
+   "story_status": "draft",
+   "cover": "covers/M-007.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "M-016",
@@ -548,7 +709,12 @@
     "In build"
    ],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/narrative-device-taxonomy/"
+   "url": "https://leapcode.consulting/frameworks/narrative-device-taxonomy/",
+   "status": "In Build",
+   "story": "Writers pick storytelling devices by habit, and no one can count which one a piece uses. The Narrative Device Taxonomy names every device, so a writer picks one on purpose and use can be measured.",
+   "story_status": "draft",
+   "cover": "covers/M-016.svg",
+   "accent": "#19A07E"
   },
   {
    "code": "M-008",
@@ -564,7 +730,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/self-awareness-calibration-model/"
+   "url": "https://leapcode.consulting/frameworks/self-awareness-calibration-model/",
+   "status": "Live",
+   "story": "The Self-Awareness Calibration Model is a short set of questions that shows how closely your own view matches the facts. The answer sets how much weight your own view gets in a score.",
+   "story_status": "draft",
+   "cover": "covers/M-008.svg",
+   "accent": "#4D1517"
   },
   {
    "code": "M-010",
@@ -580,7 +751,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/self-perception-pattern-model/"
+   "url": "https://leapcode.consulting/frameworks/self-perception-pattern-model/",
+   "status": "Live",
+   "story": "The Self-Perception Pattern Model shows whether you tend to rate yourself high, low or about right. It compares your own scores with the evidence across at least 4 areas.",
+   "story_status": "draft",
+   "cover": "covers/M-010.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "M-017",
@@ -598,7 +774,12 @@
     "In build"
    ],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/strategic-discovery-brief-model/"
+   "url": "https://leapcode.consulting/frameworks/strategic-discovery-brief-model/",
+   "status": "In Build",
+   "story": "Without a shared brief, every step asks the founder the same questions again. The Strategic Discovery Brief Model captures the founder's story and goals once, so every later step starts from them.",
+   "story_status": "draft",
+   "cover": "covers/M-017.svg",
+   "accent": "#1E170D"
   },
   {
    "code": "M-009",
@@ -613,7 +794,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/vision-calibration-model/"
+   "url": "https://leapcode.consulting/frameworks/vision-calibration-model/",
+   "status": "Live",
+   "story": "The Vision Calibration Model tests a target: is the Desired Reality (Vision) clear, and is the leap from your Current Reality (Now) one you can make? It works across 4 horizons: a quarter, a year, 3 years and 5 years.",
+   "story_status": "draft",
+   "cover": "covers/M-009.svg",
+   "accent": "#012D4F"
   },
   {
    "code": "M-004",
@@ -628,7 +814,12 @@
    ],
    "tags": [],
    "adapted_from": "",
-   "url": "https://leapcode.consulting/frameworks/willingness-to-pay-calibration-model/"
+   "url": "https://leapcode.consulting/frameworks/willingness-to-pay-calibration-model/",
+   "status": "Live",
+   "story": "The Willingness-to-Pay Calibration Model finds the price band customers accept, from too cheap to too dear. It is the one shared source Pricing OS draws on.",
+   "story_status": "draft",
+   "cover": "covers/M-004.svg",
+   "accent": "#013427"
   }
  ],
  "ventures": [
