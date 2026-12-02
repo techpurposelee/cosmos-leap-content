@@ -19,11 +19,12 @@ def main():
         c = cards.get(i["code"])
         assert c and c.get("status") in STATUSES, f"{i['code']}: card status missing or unknown (run tools/sync_status.py)"
         assert c.get("story_status") in ("draft", "approved"), f"{i['code']}: story_status must be draft or approved"
+        assert 2 <= len(c.get("impacts", [])) <= 3 and all(isinstance(b, str) and b for b in c["impacts"]), f"{i['code']}: impacts must be 2-3 strings"
         webp = ROOT / "public/covers" / f"{i['code']}.webp"
         svg = ROOT / "public/covers" / f"{i['code']}.svg"
         assert webp.exists() or svg.exists(), f"{i['code']}: no cover (run tools/build_covers.py)"
         cover = f"covers/{i['code']}.webp" if webp.exists() else f"covers/{i['code']}.svg"
-        items.append({**i, "status": c["status"], "story": c.get("story", ""), "story_status": c["story_status"], "cover": cover, "accent": c["accent"]})
+        items.append({**i, "status": c["status"], "story": c.get("story", ""), "impacts": c.get("impacts", []), "story_status": c["story_status"], "cover": cover, "accent": c["accent"]})
     kinds = {"operating_systems": "operating_system", "frameworks": "framework", "models": "model"}
     counts = {k: {"count": sum(1 for i in items if i["kind"] == v), "display": cat["stated"].get(k, "")} for k, v in kinds.items()}
     counts["building_blocks"] = {"count": None, "display": cat["stated"].get("building_blocks", "")}

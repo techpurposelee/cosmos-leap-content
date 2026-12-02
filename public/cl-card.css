@@ -1,4 +1,4 @@
-/* Shared system card (card-spec.md v1.0, KZ 02-12-26). Theme only through --cl-accent, --cl-ink, --cl-surface,
+/* Shared system card (card-spec.md v1.1, KZ 02-12-26). Theme only through --cl-accent, --cl-ink, --cl-surface,
    --cl-radius, --cl-font. Status colours are fixed (Registry {ps}, R11) and sit on the icon only. */
 cl-system-card { display: block; }
 .cl-card {
@@ -39,12 +39,20 @@ cl-system-card { display: block; }
 .cl-card[data-status="live"] .cl-card__mark { color: #1B4332; }
 .cl-card[data-status="in-build"] .cl-card__mark { color: #40916C; }
 .cl-card[data-status="concept"] .cl-card__mark { color: #28518C; }
-.cl-card__kind { font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .cl-card__name { margin-top: 0; margin-bottom: 0; font-size: 1.25rem; line-height: 1.2; }
 .cl-card__name a { color: inherit; text-decoration: none; }
 .cl-card__name a::after { content: ""; position: absolute; inset: 0; }
 .cl-card__story { font-size: .95rem; line-height: 1.5; }
-.cl-card__blocks { margin-top: auto !important; padding-top: .3rem; font-size: .85rem; opacity: .75; }
+.cl-card__impacts { margin: 0 1.1rem; padding: 0; list-style: none; display: grid; gap: .35rem; font-size: .95rem; line-height: 1.4; }
+.cl-card__impacts li { position: relative; padding-left: 1.1rem; }
+.cl-card__impacts li::before { content: ""; position: absolute; left: 0; top: .5em; width: .5rem; height: .5rem; background: var(--_accent); }
+.cl-card__foot { margin-top: auto !important; padding-top: .6rem; border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent); display: flex; align-items: flex-end; justify-content: space-between; gap: .75rem; }
+.cl-card__foot p { margin: 0; display: flex; align-items: center; gap: .4rem; }
+.cl-card__icon { width: 1.15rem; height: 1.15rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.cl-card__blocks span { display: grid; line-height: 1.2; }
+.cl-card__blocks strong { font-size: .85rem; }
+.cl-card__blocks small { font-size: .72rem; opacity: .7; }
+.cl-card__kind { margin-left: auto !important; padding: .2rem .5rem; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; border: 1px solid currentColor; border-radius: var(--cl-radius, 0); }
 .cl-card:hover, .cl-card:focus-within { border-color: var(--_accent); }
 .cl-card:focus-within { outline: 3px solid var(--_accent); outline-offset: 2px; }
 .cl-card__name a:focus-visible { outline: none; }

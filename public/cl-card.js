@@ -1,4 +1,4 @@
-// <cl-system-card code="OS-006" feed="…/feed.json"> — the shared system card (card-spec.md v1.0, KZ 02-12-26).
+// <cl-system-card code="OS-006" feed="…/feed.json"> — the shared system card (card-spec.md v1.1, KZ 02-12-26).
 // Renders light-DOM markup with text nodes only; one feed fetch per page. Attribute `drafts` shows draft stories.
 const STATUS = {
   'Live': ['●', 'live'],
@@ -6,6 +6,24 @@ const STATUS = {
   'Concept': ['○', 'concept'],
 };
 const KIND = { operating_system: 'OS', framework: 'Framework', model: 'Model' };
+// 20x20 stroke pictograms (same as tools/build_covers_v2.py): OS = layers it runs on, Framework = a frame, Model = linked parts.
+const ICON = {
+  operating_system: '<path d="M10 2.5 17.5 6 10 9.5 2.5 6Z"/><path d="m2.5 10 7.5 3.5 7.5-3.5"/><path d="m2.5 14 7.5 3.5 7.5-3.5"/>',
+  framework: '<rect x="2.5" y="2.5" width="15" height="15" rx="1.5"/><path d="M2.5 10h15M10 2.5v15"/>',
+  model: '<circle cx="10" cy="4.5" r="2.2"/><circle cx="4.5" cy="15" r="2.2"/><circle cx="15.5" cy="15" r="2.2"/><path d="m8.9 6.5-3.3 6.5M11.1 6.5l3.3 6.5M6.7 15h6.6"/>',
+  bricks: '<rect x="2" y="4" width="16" height="12" rx="1"/><path d="M2 10h16M10 4v6M6 10v6M14 10v6"/>',
+};
+const SVGNS = 'http://www.w3.org/2000/svg';
+
+// Fixed, trusted markup from ICON only (never feed text).
+function icon(key) {
+  const svg = document.createElementNS(SVGNS, 'svg');
+  svg.setAttribute('viewBox', '0 0 20 20');
+  svg.setAttribute('class', 'cl-card__icon');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.innerHTML = ICON[key] || '';
+  return svg;
+}
 const feeds = new Map();
 
 function load(url) {
@@ -66,14 +84,33 @@ class ClSystemCard extends HTMLElement {
     a.href = safeUrl(item.url, base);
     name.append(a);
 
-    card.append(cover, status, el('p', 'cl-card__kind', KIND[item.kind] || ''), name);
+    card.append(cover, status, name);
     const showDraft = this.hasAttribute('drafts');
-    const story = item.story && (item.story_status === 'approved' || showDraft) ? item.story : item.what_it_does;
-    if (story) card.append(el('p', 'cl-card__story', story));
+    const ok = item.story_status === 'approved' || showDraft;
+    const impacts = ok && Array.isArray(item.impacts) ? item.impacts.filter((b) => typeof b === 'string' && b) : [];
+    if (impacts.length) {
+      const ul = el('ul', 'cl-card__impacts');
+      impacts.forEach((b) => ul.append(el('li', null, b)));
+      card.append(ul);
+    } else {
+      const story = item.story && ok ? item.story : item.what_it_does;
+      if (story) card.append(el('p', 'cl-card__story', story));
+    }
+    const foot = el('div', 'cl-card__foot');
     if (Number.isInteger(item.building_blocks)) {
       const n = item.building_blocks;
-      card.append(el('p', 'cl-card__blocks', n + (n === 1 ? ' building block' : ' building blocks')));
+      const b = el('p', 'cl-card__blocks');
+      const txt = el('span', null);
+      txt.append(el('strong', null, n + (n === 1 ? ' building block' : ' building blocks')), el('small', null, 'the parts it is built from'));
+      b.append(icon('bricks'), txt);
+      foot.append(b);
     }
+    if (KIND[item.kind]) {
+      const k = el('p', 'cl-card__kind');
+      k.append(icon(item.kind), document.createTextNode(KIND[item.kind]));
+      foot.append(k);
+    }
+    card.append(foot);
     this.replaceChildren(card);
   }
 }

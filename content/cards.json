@@ -6,7 +6,29 @@
    "accent_source": "neutral container tone",
    "story": "A company needs a foundation before it can scale. 321 Leap OS sets up how the company is built, then walks it through Setup, Pilot, Standardize and Optimize.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 02 Domain (foundation OS, entry gate) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 02 Domain (foundation OS, entry gate) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Sets up how the company is built before it grows",
+    "Moves it through Setup, Pilot, Standardize and Optimize",
+    "Prepares the company for the scale stage"
+   ],
+   "flow": {
+    "in": [
+     "Founder's company",
+     "Current setup"
+    ],
+    "steps": [
+     "Setup",
+     "Pilot",
+     "Standardize",
+     "Optimize"
+    ],
+    "out": [
+     "Company architecture",
+     "Ready to scale"
+    ],
+    "sits": "Entry gate · then F-004"
+   }
   },
   "OS-011": {
    "status": "Live",
@@ -14,7 +36,29 @@
    "accent_source": "neutral container tone",
    "story": "Audience language drifts and competitors move. Brand Intelligence OS watches your brand, your market and your competitors, and flags when the ground moves. Each quarter ends with a brand-health review.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 02 Domain (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 02 Domain (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Watches your brand, market and competitors in one place",
+    "Flags threats, sentiment shifts and audience-language drift",
+    "Gives a quarterly brand-health review"
+   ],
+   "flow": {
+    "in": [
+     "Brand mentions",
+     "Competitors"
+    ],
+    "steps": [
+     "Monitor",
+     "Compare",
+     "Detect",
+     "Review"
+    ],
+    "out": [
+     "Threat alerts",
+     "Brand-health review"
+    ],
+    "sits": ""
+   }
   },
   "OS-003": {
    "status": "Live",
@@ -22,7 +66,28 @@
    "accent_source": "neutral container tone",
    "story": "Brandlee OS builds the brand from the founder's own story. Positioning, voice and design come out sounding like you.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Builds positioning from the founder's own story",
+    "Gives the brand a voice and design that sound like you"
+   ],
+   "flow": {
+    "in": [
+     "Founder story",
+     "Discovery brief"
+    ],
+    "steps": [
+     "Story",
+     "Positioning",
+     "Voice",
+     "Design"
+    ],
+    "out": [
+     "Positioning",
+     "Voice + design"
+    ],
+    "sits": "Uses M-017 · M-001"
+   }
   },
   "OS-018": {
    "status": "In Build",
@@ -30,7 +95,25 @@
    "accent_source": "neutral container tone",
    "story": "Client Delivery OS runs the whole service in 1 repeatable path. It starts at first intake and ends with evidence that the work landed.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Runs the whole service on 1 repeatable path",
+    "Takes each client from first intake to proof the work landed"
+   ],
+   "flow": {
+    "in": [
+     "Client intake"
+    ],
+    "steps": [
+     "Intake",
+     "Deliver",
+     "Evidence"
+    ],
+    "out": [
+     "Proof of results"
+    ],
+    "sits": ""
+   }
   },
   "OS-012": {
    "status": "Live",
@@ -38,7 +121,26 @@
    "accent_source": "neutral container tone",
    "story": "Course Engine OS turns what your experts know into courses and training your team can take.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Turns what your experts know into courses",
+    "Gives the team training it can take"
+   ],
+   "flow": {
+    "in": [
+     "Expert know-how"
+    ],
+    "steps": [
+     "Capture",
+     "Course design",
+     "Production"
+    ],
+    "out": [
+     "Courses",
+     "Team training"
+    ],
+    "sits": ""
+   }
   },
   "OS-013": {
    "status": "Live",
@@ -46,7 +148,29 @@
    "accent_source": "neutral container tone",
    "story": "Digital Operations OS plans your tools, systems and written procedures. The result: the digital side of the company runs by routine.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Plans your tools, systems and written procedures together",
+    "Runs the digital side of the company by routine",
+    "Keeps the tech stack governed by written procedures"
+   ],
+   "flow": {
+    "in": [
+     "Tools",
+     "Systems"
+    ],
+    "steps": [
+     "Plan",
+     "Document",
+     "Govern",
+     "Routine"
+    ],
+    "out": [
+     "SOPs",
+     "Steady operations"
+    ],
+    "sits": ""
+   }
   },
   "OS-005": {
    "status": "Live",
@@ -54,7 +178,27 @@
    "accent_source": "12_Node_Sets",
    "story": "Million Dollar Leap OS shapes an offer and the funnel that leads to a sale. The result: a customer can say yes to something clear.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Shapes an offer a customer can say yes to",
+    "Builds the funnel that leads to the first sale"
+   ],
+   "flow": {
+    "in": [
+     "Offer idea",
+     "Audience"
+    ],
+    "steps": [
+     "Offer",
+     "Funnel",
+     "First sale"
+    ],
+    "out": [
+     "Clear offer",
+     "First sale"
+    ],
+    "sits": "Uses M-012"
+   }
   },
   "OS-002": {
    "status": "Live",
@@ -62,7 +206,28 @@
    "accent_source": "neutral container tone",
    "story": "Marketing should not wait on 1 person's energy. Narrativelee OS turns your story into content that is planned, written and reused.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Turns your story into planned, written content",
+    "Reuses each piece across channels",
+    "Keeps marketing moving without relying on 1 person"
+   ],
+   "flow": {
+    "in": [
+     "Your story"
+    ],
+    "steps": [
+     "Plan",
+     "Write",
+     "Distribute",
+     "Reuse"
+    ],
+    "out": [
+     "Planned content",
+     "Distribution"
+    ],
+    "sits": "Runs M-003 · M-016"
+   }
   },
   "OS-008": {
    "status": "Live",
@@ -70,7 +235,29 @@
    "accent_source": "12_Node_Sets",
    "story": "Plans can sit in meetings instead of landing. PMO OS turns them into weekly sprints with named owners, so the work lands.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Turns plans into weekly sprints",
+    "Gives every piece of work a named owner",
+    "Moves work out of meetings and into delivery"
+   ],
+   "flow": {
+    "in": [
+     "Plans",
+     "Strategy"
+    ],
+    "steps": [
+     "Plan",
+     "Sprint",
+     "Owner",
+     "Deliver"
+    ],
+    "out": [
+     "Work landed",
+     "Sprint evidence"
+    ],
+    "sits": "Takes F-023 tasks"
+   }
   },
   "OS-009": {
    "status": "Live",
@@ -78,7 +265,29 @@
    "accent_source": "neutral container tone",
    "story": "Pricing OS sets a price from what customers will pay and how they value the result. Then it tests that price against 5 ethical gates.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Sets prices from what customers will pay and value",
+    "Builds tiers and frames the value clearly",
+    "Tests every price against 5 ethical gates"
+   ],
+   "flow": {
+    "in": [
+     "Willingness to pay",
+     "Customer value"
+    ],
+    "steps": [
+     "Calibrate",
+     "Tier",
+     "Frame",
+     "Audit"
+    ],
+    "out": [
+     "Price tiers",
+     "Halal check"
+    ],
+    "sits": "Uses M-004 · F-005"
+   }
   },
   "OS-014": {
    "status": "Live",
@@ -86,7 +295,28 @@
    "accent_source": "neutral container tone",
    "story": "Tool Mastery & Rollout OS picks the right tool for a job. Then it rolls the tool out in steps your team can follow.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Picks the right tool for each job",
+    "Rolls tools out in steps your team can follow",
+    "Sets tools up ready for AI agents"
+   ],
+   "flow": {
+    "in": [
+     "Job to do",
+     "Tool options"
+    ],
+    "steps": [
+     "Pick",
+     "Design",
+     "Roll out"
+    ],
+    "out": [
+     "Rollout plan",
+     "Team adoption"
+    ],
+    "sits": "Uses F-016"
+   }
   },
   "OS-007": {
    "status": "Live",
@@ -94,7 +324,27 @@
    "accent_source": "neutral container tone",
    "story": "UpLeap OS starts once the foundation is done, with a company that already runs on systems. It grows that company on 4 fronts: revenue, distribution, team and brand.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 02 Domain (post-321-LEAP graduation) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 02 Domain (post-321-LEAP graduation) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Grows a company that already runs on systems",
+    "Scales revenue, distribution, team and brand",
+    "Picks up where the foundation stages finish"
+   ],
+   "flow": {
+    "in": [
+     "Graduated company"
+    ],
+    "steps": [
+     "Revenue",
+     "Distribution",
+     "Team",
+     "Brand"
+    ],
+    "out": [
+     "Scaled company"
+    ],
+    "sits": "After OS-006 · gate F-004"
+   }
   },
   "OS-010": {
    "status": "Live",
@@ -102,7 +352,27 @@
    "accent_source": "12_Node_Sets",
    "story": "Wisdom Engine OS reads books, notes and your own know-how. It turns them into frameworks other people can use.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Turns books, notes and know-how into frameworks",
+    "Makes your know-how usable by other people"
+   ],
+   "flow": {
+    "in": [
+     "Books",
+     "Notes"
+    ],
+    "steps": [
+     "Read",
+     "Extract",
+     "Synthesize",
+     "Frame"
+    ],
+    "out": [
+     "Frameworks"
+    ],
+    "sits": ""
+   }
   },
   "F-011": {
    "status": "Live",
@@ -110,7 +380,29 @@
    "accent_source": "12_Node_Sets",
    "story": "This framework draws 9 proven sources into 1 brand-strategy method. It runs as a 13-step path from foundation to brand story.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (synthesises 9 source frameworks) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (synthesises 9 source frameworks) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Builds a brand strategy in 13 fixed steps",
+    "Moves from foundation to positioning, identity and expression",
+    "Draws on 9 source frameworks"
+   ],
+   "flow": {
+    "in": [
+     "Discovery brief",
+     "9 sources"
+    ],
+    "steps": [
+     "Foundation",
+     "Positioning",
+     "Identity",
+     "Expression"
+    ],
+    "out": [
+     "Brand story",
+     "Naming scorecard"
+    ],
+    "sits": "Uses M-017"
+   }
   },
   "F-005": {
    "status": "Live",
@@ -118,7 +410,29 @@
    "accent_source": "neutral container tone",
    "story": "The 5-Gate Pricing Audit tests a price against 5 ethical gates before it reaches a customer. We run it on our own prices too.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Tests every price against 5 ethical gates",
+    "Checks Riba first, a gate nothing overrides",
+    "Gives a pass, fail or escalate verdict"
+   ],
+   "flow": {
+    "in": [
+     "Proposed price"
+    ],
+    "steps": [
+     "Riba",
+     "Gharar",
+     "Adl",
+     "Ihtikar",
+     "Tayyab"
+    ],
+    "out": [
+     "Pass / fail",
+     "Escalate"
+    ],
+    "sits": "Inside OS-009"
+   }
   },
   "F-024": {
    "status": "Live",
@@ -126,7 +440,28 @@
    "accent_source": "12_Node_Sets",
    "story": "Growing one part of a company can cost another. BSC LEAP looks at a company through 4 balanced viewports, so none grows at another's cost.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Reads a company through 4 balanced viewports",
+    "Stops one area growing at another's cost",
+    "Covers people, capacity, finance and process"
+   ],
+   "flow": {
+    "in": [
+     "Organisation",
+     "Plan"
+    ],
+    "steps": [
+     "Legacy",
+     "Evolution",
+     "Abundance",
+     "Process"
+    ],
+    "out": [
+     "Balanced view"
+    ],
+    "sits": ""
+   }
   },
   "F-027": {
    "status": "Live",
@@ -134,7 +469,26 @@
    "accent_source": "12_Node_Sets",
    "story": "The Cascade Model maps the path a learner walks, from first awareness to a community built on tested action. The order of the steps matters.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (the order is load-bearing) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (the order is load-bearing) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Maps the path from first awareness to community",
+    "Keeps the stages in order, each built on the last"
+   ],
+   "flow": {
+    "in": [
+     "First awareness"
+    ],
+    "steps": [
+     "Awareness",
+     "Learning",
+     "Action",
+     "Community"
+    ],
+    "out": [
+     "Shared action"
+    ],
+    "sits": ""
+   }
   },
   "F-009": {
    "status": "Live",
@@ -142,7 +496,29 @@
    "accent_source": "neutral container tone",
    "story": "One strong area can hide a weak one inside a single score. The Faceted Assessment Framework scores something with many parts, such as a company, without letting that happen.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Scores things with many parts, such as a company",
+    "Stops one strong area hiding a weak one",
+    "Weights facets into one composite with a floor"
+   ],
+   "flow": {
+    "in": [
+     "Facets",
+     "Evidence"
+    ],
+    "steps": [
+     "Facets",
+     "Clusters",
+     "Weights",
+     "Composite",
+     "Override"
+    ],
+    "out": [
+     "Composite score"
+    ],
+    "sits": "Fed by F-010 · M-007"
+   }
   },
   "F-006": {
    "status": "Live",
@@ -150,7 +526,29 @@
    "accent_source": "12_Node_Sets",
    "story": "The Fact-Check Framework gives 11 steps to test a claim before you repeat it. Each check ends in a verdict on a 6-point scale.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (6-point verdict scale) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (6-point verdict scale) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Tests a claim in 11 steps before you repeat it",
+    "Traces each claim to its origin and checks sources",
+    "Gives a verdict with its chain of reasoning"
+   ],
+   "flow": {
+    "in": [
+     "A claim"
+    ],
+    "steps": [
+     "Decompose",
+     "Investigate",
+     "Trace",
+     "Verdict",
+     "Explain"
+    ],
+    "out": [
+     "Verdict",
+     "Fact-check card"
+    ],
+    "sits": ""
+   }
   },
   "F-026": {
    "status": "Live",
@@ -158,7 +556,26 @@
    "accent_source": "12_Node_Sets",
    "story": "Flow Gears describes how 1 person handles work in 4 gears: capture, plan, do, review. Each gear has its own sub-gears.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (meta-gears with sub-gears) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (meta-gears with sub-gears) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Shows how 1 person handles work in 4 gears",
+    "Moves work through capture, plan, do and review"
+   ],
+   "flow": {
+    "in": [
+     "Incoming work"
+    ],
+    "steps": [
+     "Capture",
+     "Plan",
+     "Do",
+     "Review"
+    ],
+    "out": [
+     "Finished work"
+    ],
+    "sits": ""
+   }
   },
   "F-004": {
    "status": "Live",
@@ -166,7 +583,28 @@
    "accent_source": "12_Node_Sets",
    "story": "The Graduation Threshold Framework sets 5 checks a company passes before it moves from the foundation stages to scale. It is the gate between 321 Leap OS and UpLeap OS.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (321-LEAP graduates, UpLeap readiness) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (321-LEAP graduates, UpLeap readiness) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Checks 5 areas before a company moves to scale",
+    "Covers finance, brand, operations, founder health and Maqasid",
+    "Stops one weak area hiding behind a strong total"
+   ],
+   "flow": {
+    "in": [
+     "Foundation graduate"
+    ],
+    "steps": [
+     "Financial",
+     "Brand",
+     "Operations",
+     "Founder health",
+     "Maqasid"
+    ],
+    "out": [
+     "Scale readiness"
+    ],
+    "sits": "Gate OS-006 → OS-007"
+   }
   },
   "F-010": {
    "status": "Live",
@@ -174,7 +612,26 @@
    "accent_source": "12_Node_Sets",
    "story": "Pre-Assessment Intelligence uses what you already know about yourself, from other tests, to sharpen the starting picture. Those results feed the Faceted Assessment Framework.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (modifier inputs to F-009) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (modifier inputs to F-009) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Uses results from other tests you have taken",
+    "Adds them as inputs to facet scores",
+    "Sharpens the starting picture"
+   ],
+   "flow": {
+    "in": [
+     "Test results"
+    ],
+    "steps": [
+     "Catalog",
+     "Map",
+     "Apply"
+    ],
+    "out": [
+     "Sharper baseline"
+    ],
+    "sits": "Feeds F-009"
+   }
   },
   "F-012": {
    "status": "Live",
@@ -182,7 +639,28 @@
    "accent_source": "neutral container tone",
    "story": "Without an Islamic ethics lens, interest and uncertainty in a contract can go unassessed. The Shariah Audit Framework reads contracts and financing terms through that lens. It flags exposure; it issues no rulings.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (Riba/Gharar exposure unassessed) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (Riba/Gharar exposure unassessed) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Reads contracts and financing terms for Shariah exposure",
+    "Flags Riba, Gharar and Maysir risks",
+    "Flags exposure only; it issues no rulings"
+   ],
+   "flow": {
+    "in": [
+     "Contracts",
+     "Term sheets"
+    ],
+    "steps": [
+     "Intake",
+     "Riba gate",
+     "Maqasid filter",
+     "Verdict"
+    ],
+    "out": [
+     "Faith · Fiqh · Form"
+    ],
+    "sits": ""
+   }
   },
   "F-025": {
    "status": "Live",
@@ -190,7 +668,29 @@
    "accent_source": "12_Node_Sets",
    "story": "SOCIETY names the 7 stages a company matures through. Each kind of help is then sized to the stage.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Names the 7 stages a company matures through",
+    "Sizes each kind of help to the stage"
+   ],
+   "flow": {
+    "in": [
+     "Venture"
+    ],
+    "steps": [
+     "Setup",
+     "Standardize",
+     "Optimize",
+     "Scale",
+     "Integrate",
+     "Ecosystem",
+     "Transcend"
+    ],
+    "out": [
+     "Stage-sized help"
+    ],
+    "sits": ""
+   }
   },
   "F-023": {
    "status": "Live",
@@ -198,7 +698,28 @@
    "accent_source": "12_Node_Sets",
    "story": "Busy work can lose sight of strategy. The Strategy Cascade Framework connects every task to a strategic goal through 5 levels, so no one is busy for its own sake.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (line of sight) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (line of sight) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Links every task to a strategic goal",
+    "Breaks strategy into 5 levels, down to the task",
+    "Ends busy work with no strategic purpose"
+   ],
+   "flow": {
+    "in": [
+     "Strategic goal"
+    ],
+    "steps": [
+     "Objective",
+     "KPI",
+     "Program",
+     "Project",
+     "Task"
+    ],
+    "out": [
+     "Traceable tasks"
+    ],
+    "sits": "Feeds OS-008"
+   }
   },
   "F-016": {
    "status": "Live",
@@ -206,7 +727,30 @@
    "accent_source": "12_Node_Sets",
    "story": "Setting up a tool needs repeatable steps, not just a goal. The Tool Instance Design Framework gives 7 steps to set a tool up so it fits how your team really works.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (outcomes without a step sequence) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (outcomes without a step sequence) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Sets a tool up in 7 steps to fit your team",
+    "Designs boards, dashboards and fields before rollout",
+    "Checks what the tool can really do first"
+   ],
+   "flow": {
+    "in": [
+     "Chosen tool"
+    ],
+    "steps": [
+     "Reconcile",
+     "Boards",
+     "OKR / KPI",
+     "Dashboards",
+     "Fields",
+     "Portfolio",
+     "PMO merge"
+    ],
+    "out": [
+     "Tool instance"
+    ],
+    "sits": "Inside OS-014"
+   }
   },
   "F-018": {
    "status": "Live",
@@ -214,7 +758,28 @@
    "accent_source": "12_Node_Sets",
    "story": "The Venture Validation Engine takes an idea, an offer or a new channel to evidence, step by step. When customer proof is missing, the answer is the next test, not a guess.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (without guessing) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (without guessing) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Takes an idea, offer or channel to evidence",
+    "Turns missing customer proof into the next test",
+    "Routes each venture to the right sister system"
+   ],
+   "flow": {
+    "in": [
+     "Idea or offer"
+    ],
+    "steps": [
+     "Intake",
+     "Fit check",
+     "Modules",
+     "Routing"
+    ],
+    "out": [
+     "Evidence",
+     "Next test"
+    ],
+    "sits": ""
+   }
   },
   "F-031": {
    "status": "In Build",
@@ -222,7 +787,25 @@
    "accent_source": "12_Node_Sets",
    "story": "When brand voice is described loosely, it gets worked out again each time. Voice DNA & Tone Architecture fixes your brand's voice once, then lets the tone change by context.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 04 problem (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 04 problem (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Fixes your brand voice once",
+    "Lets the tone shift by context, with set dials"
+   ],
+   "flow": {
+    "in": [
+     "Brand"
+    ],
+    "steps": [
+     "Voice dimensions",
+     "Tone dials"
+    ],
+    "out": [
+     "Steady voice",
+     "Context tone"
+    ],
+    "sits": ""
+   }
   },
   "M-001": {
    "status": "Live",
@@ -230,7 +813,25 @@
    "accent_source": "12_Node_Sets",
    "story": "The Archetype-Operator-Maqasid Mapping Table links a brand's character to the sources it borrows from and the purpose it serves. It is the single reference for character-led brand, content and pricing decisions.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 03 problem (single reference across Brandlee, NRL, Pricing OS) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 03 problem (single reference across Brandlee, NRL, Pricing OS) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Links a brand's character to its sources and purpose",
+    "Gives brand, content and pricing work one reference"
+   ],
+   "flow": {
+    "in": [
+     "Archetype"
+    ],
+    "steps": [
+     "Archetype",
+     "Operator sources",
+     "Maqasid aim"
+    ],
+    "out": [
+     "Mapping table"
+    ],
+    "sits": "Used by OS-003 · OS-002 · OS-009"
+   }
   },
   "M-003": {
    "status": "Live",
@@ -238,7 +839,32 @@
    "accent_source": "12_Node_Sets",
    "story": "The Content Flywheel Model stops one-and-done content. Its 8 steps turn 1 strong piece into many, then feed the results back in.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 03 problem (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 03 problem (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Turns 1 strong piece into many",
+    "Feeds results back into the next piece",
+    "Ends one-and-done content"
+   ],
+   "flow": {
+    "in": [
+     "Pillar piece"
+    ],
+    "steps": [
+     "Create",
+     "Extract",
+     "Measure",
+     "Double down",
+     "Atomize",
+     "Amplify",
+     "Monetize",
+     "Feed back"
+    ],
+    "out": [
+     "Many pieces",
+     "Feedback loop"
+    ],
+    "sits": "Inside OS-002"
+   }
   },
   "M-012": {
    "status": "Live",
@@ -246,7 +872,28 @@
    "accent_source": "12_Node_Sets",
    "story": "The Copy & Hooks Library is a counted library of hooks, headlines and calls to action, sorted by what each does for the reader. Each piece is matched to the offer tier.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 03 problem (tier-matched) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 03 problem (tier-matched) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Gives writers counted hooks, headlines and calls to action",
+    "Sorts each by what it does for the reader",
+    "Screens every item for ethical (Tayyab) persuasion"
+   ],
+   "flow": {
+    "in": [
+     "Offer",
+     "Audience"
+    ],
+    "steps": [
+     "Archetype",
+     "Category",
+     "Pick"
+    ],
+    "out": [
+     "Hook",
+     "Headline + CTA"
+    ],
+    "sits": "Used by OS-002 · OS-005"
+   }
   },
   "M-007": {
    "status": "Live",
@@ -254,7 +901,25 @@
    "accent_source": "neutral container tone",
    "story": "The Dual-Layer Composite Scoring Model mixes what you say about your company with what the evidence shows. The mix is weighted by how well you read yourself.",
    "story_status": "draft",
-   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Combines self-report with hard evidence per facet",
+    "Weights your view by how well you read yourself"
+   ],
+   "flow": {
+    "in": [
+     "Self-view",
+     "Evidence"
+    ],
+    "steps": [
+     "Weigh",
+     "Combine"
+    ],
+    "out": [
+     "Composite score"
+    ],
+    "sits": "Weights from M-008"
+   }
   },
   "M-016": {
    "status": "In Build",
@@ -262,7 +927,26 @@
    "accent_source": "12_Node_Sets",
    "story": "Writers pick storytelling devices by habit, and no one can count which one a piece uses. The Narrative Device Taxonomy names every device, so a writer picks one on purpose and use can be measured.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 03 problem (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 03 problem (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Names every storytelling device in 8 classes",
+    "Lets a writer pick a device on purpose",
+    "Makes device use countable in audits"
+   ],
+   "flow": {
+    "in": [
+     "Draft piece"
+    ],
+    "steps": [
+     "Category",
+     "Form",
+     "Pick"
+    ],
+    "out": [
+     "Chosen device"
+    ],
+    "sits": "Inside OS-002"
+   }
   },
   "M-008": {
    "status": "Live",
@@ -270,7 +954,27 @@
    "accent_source": "12_Node_Sets",
    "story": "The Self-Awareness Calibration Model is a short set of questions that shows how closely your own view matches the facts. The answer sets how much weight your own view gets in a score.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 03 problem (assigns subjective-layer weight) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 03 problem (assigns subjective-layer weight) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Shows how closely your self-view matches the facts",
+    "Asks 5 short questions, then checks after the audit",
+    "Sets how much your self-rating counts"
+   ],
+   "flow": {
+    "in": [
+     "5 questions"
+    ],
+    "steps": [
+     "Feedback",
+     "Prediction",
+     "Blind spots",
+     "Reflection"
+    ],
+    "out": [
+     "Calibration tier"
+    ],
+    "sits": "Feeds M-007"
+   }
   },
   "M-010": {
    "status": "Live",
@@ -278,7 +982,26 @@
    "accent_source": "neutral container tone",
    "story": "The Self-Perception Pattern Model shows whether you tend to rate yourself high, low or about right. It compares your own scores with the evidence across at least 4 areas.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 03 problem (gap analysis across N>=4 facets) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 03 problem (gap analysis across N>=4 facets) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Shows if you rate yourself high, low or about right",
+    "Sorts the gap into 1 of 4 patterns"
+   ],
+   "flow": {
+    "in": [
+     "Self-rating",
+     "Evidence"
+    ],
+    "steps": [
+     "Gap",
+     "Direction",
+     "Magnitude"
+    ],
+    "out": [
+     "1 of 4 patterns"
+    ],
+    "sits": "Reads F-009 facets"
+   }
   },
   "M-017": {
    "status": "In Build",
@@ -286,7 +1009,27 @@
    "accent_source": "neutral container tone",
    "story": "Without a shared brief, every step asks the founder the same questions again. The Strategic Discovery Brief Model captures the founder's story and goals once, so every later step starts from them.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 03 problem (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 03 problem (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Captures the founder's story and goals once",
+    "Hands every later step the same starting brief",
+    "Stops each system re-asking the founder"
+   ],
+   "flow": {
+    "in": [
+     "Founder story",
+     "Goals"
+    ],
+    "steps": [
+     "Capture",
+     "Structure",
+     "Hand off"
+    ],
+    "out": [
+     "Discovery brief"
+    ],
+    "sits": "Feeds F-011 · OS-003"
+   }
   },
   "M-009": {
    "status": "Live",
@@ -294,7 +1037,29 @@
    "accent_source": "12_Node_Sets",
    "story": "The Vision Calibration Model tests a target: is the Desired Reality (Vision) clear, and is the leap from your Current Reality (Now) one you can make? It works across 4 horizons: a quarter, a year, 3 years and 5 years.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 03 problem (four standard horizons) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 03 problem (four standard horizons) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Checks that the Desired Reality (Vision) is clear",
+    "Tests if the jump from Now to Vision is realistic",
+    "Sets targets on 4 horizons, quarter to 5 years"
+   ],
+   "flow": {
+    "in": [
+     "Now",
+     "Vision"
+    ],
+    "steps": [
+     "Now",
+     "Where",
+     "Horizon",
+     "Reach check",
+     "Floor check"
+    ],
+    "out": [
+     "Calibrated target"
+    ],
+    "sits": ""
+   }
   },
   "M-004": {
    "status": "Live",
@@ -302,7 +1067,26 @@
    "accent_source": "12_Node_Sets",
    "story": "The Willingness-to-Pay Calibration Model finds the price band customers accept, from too cheap to too dear. It is the one shared source Pricing OS draws on.",
    "story_status": "draft",
-   "story_sources": "what_it_does + Registry 03 problem (single source of truth for Pricing OS) (drafted by Claude 02-12-26; KZ to approve)"
+   "story_sources": "what_it_does + Registry 03 problem (single source of truth for Pricing OS) (drafted by Claude 02-12-26; KZ to approve) · v1.1 impacts + flow from what_it_does and Registry Domain/Problem/Steps (Claude 02-12-26; KZ to approve)",
+   "impacts": [
+    "Finds the price band customers accept",
+    "Marks the too-cheap and too-expensive edges",
+    "Flags how confident each price reading is"
+   ],
+   "flow": {
+    "in": [
+     "Customer answers"
+    ],
+    "steps": [
+     "Method",
+     "Four bands",
+     "Confidence"
+    ],
+    "out": [
+     "Price band"
+    ],
+    "sits": "Inside OS-009"
+   }
   }
  },
  "registry": "Cosmos_Leap_Registry_v6_52.xlsx"
