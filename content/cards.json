@@ -1171,7 +1171,263 @@
     ],
     "sits": "Under the Pillar Model"
    }
+  },
+  "M-015": {
+   "status": "Concept",
+   "accent": "#322A1F",
+   "accent_source": "12_Node_Sets",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "impacts": [
+    "Asks one question per role: were its dues given",
+    "Places each role in 1 of 5 zones per cycle",
+    "Replaces 1–10 bands that invite averaging"
+   ],
+   "flow": {
+    "in": [
+     "Role dues",
+     "Cycle evidence"
+    ],
+    "steps": [
+     "Gate 1: due",
+     "Gate 2: size",
+     "Zone 1–5"
+    ],
+    "out": [
+     "Zone per role"
+    ],
+    "sits": ""
+   }
+  },
+  "F-008": {
+   "status": "Live",
+   "accent": "#322A1F",
+   "accent_source": "12_Node_Sets",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "impacts": [
+    "Gives every shade a fixed meaning across 7 slots",
+    "Lets each brand bind its own hex values",
+    "Ends decorative use with no meaning behind it"
+   ],
+   "flow": {
+    "in": [
+     "Brand identity"
+    ],
+    "steps": [
+     "Primary",
+     "Action",
+     "Growth",
+     "Anchor",
+     "Energy",
+     "Insight",
+     "Ground"
+    ],
+    "out": [
+     "Semantic palette"
+    ],
+    "sits": ""
+   }
+  },
+  "F-033": {
+   "status": "Concept",
+   "accent": "#1E170D",
+   "accent_source": "neutral container tone",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "impacts": [
+    "Compares the venture with the founder's intention charter",
+    "Checks at every phase change, before the next phase",
+    "Names drift early, on 5 axes"
+   ],
+   "flow": {
+    "in": [
+     "Niyyah Charter",
+     "Current state"
+    ],
+    "steps": [
+     "Charter",
+     "Phase change",
+     "5-axis diff",
+     "Name drift"
+    ],
+    "out": [
+     "Drift named"
+    ],
+    "sits": ""
+   }
+  },
+  "M-023": {
+   "status": "Concept",
+   "accent": "#012D4F",
+   "accent_source": "12_Node_Sets",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "impacts": [
+    "Fixes the object types and fields in your notes",
+    "Binds each label to a shared code",
+    "Lets any system read the same knowledge"
+   ],
+   "flow": {
+    "in": [
+     "Notes and records"
+    ],
+    "steps": [
+     "Object types",
+     "Fields",
+     "Label codes"
+    ],
+    "out": [
+     "Readable objects"
+    ],
+    "sits": ""
+   }
+  },
+  "F-002": {
+   "status": "Live",
+   "accent": "#2A2939",
+   "accent_source": "12_Node_Sets",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "impacts": [
+    "Builds modular kits before any integration",
+    "Surfaces architecture calls and collects confirmations",
+    "Ends monolith-first builds"
+   ],
+   "flow": {
+    "in": [
+     "Build request"
+    ],
+    "steps": [
+     "Build kit",
+     "Surface calls",
+     "Confirm",
+     "Merge"
+    ],
+    "out": [
+     "Merged build"
+    ],
+    "sits": ""
+   }
+  },
+  "F-017": {
+   "status": "Concept",
+   "accent": "#2B0D0D",
+   "accent_source": "12_Node_Sets",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "impacts": [
+    "Replaces number grades with 5 developmental stages",
+    "Stages each dimension and cycle, never the person",
+    "Separates capability from a person's worth"
+   ],
+   "flow": {
+    "in": [
+     "Role evidence"
+    ],
+    "steps": [
+     "Seed",
+     "Sprout",
+     "Sapling",
+     "Shade",
+     "Seedbearer"
+    ],
+    "out": [
+     "Stage per dimension"
+    ],
+    "sits": ""
+   }
+  },
+  "OS-017": {
+   "status": "Concept",
+   "accent": "#1E170D",
+   "accent_source": "neutral container tone",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "impacts": [
+    "Maps who needs which tool by designation",
+    "Gives each role its own learning path",
+    "Measures real adoption, not just setup"
+   ],
+   "flow": {
+    "in": [
+     "Rollout blueprint"
+    ],
+    "steps": [
+     "Designations",
+     "Learning paths",
+     "Governance",
+     "Scorecard"
+    ],
+    "out": [
+     "Adoption scorecard"
+    ],
+    "sits": "After OS-014"
+   }
+  },
+  "M-005": {
+   "status": "Live",
+   "accent": "#2A2939",
+   "accent_source": "12_Node_Sets",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "impacts": [
+    "Checks work on 4 dimensions before a client sees it",
+    "Requires all 4 to pass to clear the gate",
+    "Returns pass, revise or escalate per dimension"
+   ],
+   "flow": {
+    "in": [
+     "Deliverable"
+    ],
+    "steps": [
+     "Strategic",
+     "Tactical",
+     "Integrity",
+     "Aesthetic"
+    ],
+    "out": [
+     "Cleared to ship"
+    ],
+    "sits": ""
+   }
+  },
+  "process-layers-model": {
+   "status": "Live",
+   "accent": "#1E170D",
+   "accent_source": "neutral; no Registry code (site lifecycle: live)",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "impacts": [
+    "Defines work at 4 altitudes, from strategy to SOP",
+    "Uses the same altitudes in every function",
+    "Fixes a problem at the right altitude"
+   ],
+   "flow": {
+    "in": [
+     "A function"
+    ],
+    "steps": [
+     "Strategy",
+     "Policy",
+     "Workflow",
+     "SOP"
+    ],
+    "out": [
+     "Right-level fix"
+    ],
+    "sits": "Used by OS-008"
+   }
   }
  },
- "registry": "Cosmos_Leap_Registry_v6_53.xlsx"
+ "registry": "Cosmos_Leap_Registry_v6_54.xlsx"
 }

@@ -1,20 +1,20 @@
 {
  "schema": 1,
  "card_spec": "card-spec.md",
- "generated": "2026-12-03T13:52:52Z",
+ "generated": "2026-12-03T16:16:34Z",
  "rule": "public catalogue: only items described publicly are counted",
  "source": "https://leapcode.consulting/frameworks/",
  "counts": {
   "operating_systems": {
-   "count": 14,
+   "count": 15,
    "display": "13+"
   },
   "frameworks": {
-   "count": 15,
+   "count": 19,
    "display": "15+"
   },
   "models": {
-   "count": 12,
+   "count": 16,
    "display": "10+"
   },
   "building_blocks": {
@@ -1072,6 +1072,222 @@
    ],
    "story_status": "approved",
    "cover": "covers/organisational-functions-model.svg",
+   "accent": "#1E170D"
+  },
+  {
+   "code": "M-015",
+   "slug": "adl-zone-scale",
+   "kind": "model",
+   "name": "Adl Zone Scale",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Criterion-referenced 1–5 zone per role per cycle asking whether that role's dues were actually given, replacing a 1–10 band.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Concept",
+   "story": "",
+   "impacts": [
+    "Asks one question per role: were its dues given",
+    "Places each role in 1 of 5 zones per cycle",
+    "Replaces 1–10 bands that invite averaging"
+   ],
+   "story_status": "draft",
+   "cover": "covers/M-015.svg",
+   "accent": "#322A1F"
+  },
+  {
+   "code": "F-008",
+   "slug": "colour-constitution-framework",
+   "kind": "framework",
+   "name": "Colour Constitution Framework",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Seven-slot semantic colour architecture for visual identity; the slots are universal, each brand binds its own hex values.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Live",
+   "story": "",
+   "impacts": [
+    "Gives every shade a fixed meaning across 7 slots",
+    "Lets each brand bind its own hex values",
+    "Ends decorative use with no meaning behind it"
+   ],
+   "story_status": "draft",
+   "cover": "covers/F-008.svg",
+   "accent": "#322A1F"
+  },
+  {
+   "code": "F-033",
+   "slug": "niyyah-re-examination-gate",
+   "kind": "framework",
+   "name": "Niyyah Re-examination Gate",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "At every phase transition, compares the venture's current state with the founder's own intention charter so drift is named early.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Concept",
+   "story": "",
+   "impacts": [
+    "Compares the venture with the founder's intention charter",
+    "Checks at every phase change, before the next phase",
+    "Names drift early, on 5 axes"
+   ],
+   "story_status": "draft",
+   "cover": "covers/F-033.svg",
+   "accent": "#1E170D"
+  },
+  {
+   "code": "M-023",
+   "slug": "knowledge-object-model",
+   "kind": "model",
+   "name": "Knowledge Object Model",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Fixes knowledge-base object types, fields and the codes their labels bind to, so any system can read them.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Concept",
+   "story": "",
+   "impacts": [
+    "Fixes the object types and fields in your notes",
+    "Binds each label to a shared code",
+    "Lets any system read the same knowledge"
+   ],
+   "story_status": "draft",
+   "cover": "covers/M-023.svg",
+   "accent": "#012D4F"
+  },
+  {
+   "code": "F-002",
+   "slug": "kit-then-merge-build-protocol",
+   "kind": "framework",
+   "name": "Kit-then-Merge Build Protocol",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Build modular kits first, surface architectural calls, collect confirmations, then merge.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Live",
+   "story": "",
+   "impacts": [
+    "Builds modular kits before any integration",
+    "Surfaces architecture calls and collects confirmations",
+    "Ends monolith-first builds"
+   ],
+   "story_status": "draft",
+   "cover": "covers/F-002.svg",
+   "accent": "#2A2939"
+  },
+  {
+   "code": "F-017",
+   "slug": "growth-tree-standard",
+   "kind": "framework",
+   "name": "Growth Tree Standard",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Criterion-referenced five-stage developmental scale, staged per dimension, domain and cycle, never per person, replacing numeric performance grading.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Concept",
+   "story": "",
+   "impacts": [
+    "Replaces number grades with 5 developmental stages",
+    "Stages each dimension and cycle, never the person",
+    "Separates capability from a person's worth"
+   ],
+   "story_status": "draft",
+   "cover": "covers/F-017.svg",
+   "accent": "#2B0D0D"
+  },
+  {
+   "code": "OS-017",
+   "slug": "technology-adoption-learning-os",
+   "kind": "operating_system",
+   "name": "Technology Adoption & Learning OS",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "The human side of tool rollout: designation mapping, role-based learning paths, admin governance and an adoption scorecard.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Concept",
+   "story": "",
+   "impacts": [
+    "Maps who needs which tool by designation",
+    "Gives each role its own learning path",
+    "Measures real adoption, not just setup"
+   ],
+   "story_status": "draft",
+   "cover": "covers/OS-017.svg",
+   "accent": "#1E170D"
+  },
+  {
+   "code": "M-005",
+   "slug": "stia-audit-model",
+   "kind": "model",
+   "name": "STIA Audit Model",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Four-dimension quality gate (strategic, tactical, integrity, aesthetic); all four must pass before anything reaches a client.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Live",
+   "story": "",
+   "impacts": [
+    "Checks work on 4 dimensions before a client sees it",
+    "Requires all 4 to pass to clear the gate",
+    "Returns pass, revise or escalate per dimension"
+   ],
+   "story_status": "draft",
+   "cover": "covers/M-005.svg",
+   "accent": "#2A2939"
+  },
+  {
+   "code": "",
+   "slug": "process-layers-model",
+   "kind": "model",
+   "name": "Process Layers Model",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Altitudes at which work is defined — strategy, policy, workflow, SOP — applied to every function.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Live",
+   "story": "",
+   "impacts": [
+    "Defines work at 4 altitudes, from strategy to SOP",
+    "Uses the same altitudes in every function",
+    "Fixes a problem at the right altitude"
+   ],
+   "story_status": "draft",
+   "cover": "covers/process-layers-model.svg",
    "accent": "#1E170D"
   }
  ],
