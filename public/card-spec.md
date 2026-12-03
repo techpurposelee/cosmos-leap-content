@@ -17,7 +17,7 @@ their order and the status language are fixed here. Data: `feed.json` → `catal
 | 3 | Name (heading, links to the page) | `name`, `url` | As written in the feed (keep ™). |
 | 4 | Impacts | `impacts` | 2–3 bullets, each the result it creates; verb first, ≤ 12 words, never the system's name. Same draft/approved rule as `story`. Fallback: `story`, then `what_it_does`. |
 | 5 | Building blocks (bottom left) | `building_blocks` | Brick pictogram + "120 building blocks"; hide when null. (v1.2: the "the parts it is built from" line was dropped, KZ 03-12-26.) |
-| 6 | Kind (bottom right) | `kind` | Pictogram + word: `operating_system` → layers + **OS** · `framework` → frame + **Framework** · `model` → linked nodes + **Model**. Pictograms: `cl-card.js` ICON (Registry has no kind-level icon yet; proposal pending KZ). |
+| 6 | Kind (bottom right) | `kind` | Pictogram + word: `operating_system` → layers + **OS** · `framework` → frame + **Framework** · `model` → linked nodes + **Model**. Pictograms: `cl-card.js` ICON. Registry v6.54: {sk1}💽 Operating System · {sk2}🔲 Framework · {sk3}🖇️ Model (set {sk}🎴 System Kinds, KZ 03-12-26). |
 
 ## Status language (Registry 20_Colour_Philosophy R11, the {ps} register)
 
