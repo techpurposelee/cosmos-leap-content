@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "card_spec": "card-spec.md",
- "generated": "2026-12-02T12:57:47Z",
+ "generated": "2026-12-03T13:02:48Z",
  "rule": "public catalogue: only items described publicly are counted",
  "source": "https://leapcode.consulting/frameworks/",
  "counts": {
@@ -45,7 +45,7 @@
     "Moves it through Setup, Pilot, Standardize and Optimize",
     "Prepares the company for the scale stage"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-006.svg",
    "accent": "#1E170D"
   },
@@ -71,7 +71,7 @@
     "Flags threats, sentiment shifts and audience-language drift",
     "Gives a quarterly brand-health review"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-011.svg",
    "accent": "#1E170D"
   },
@@ -96,7 +96,7 @@
     "Builds positioning from the founder's own story",
     "Gives the brand a voice and design that sound like you"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-003.svg",
    "accent": "#1E170D"
   },
@@ -123,7 +123,7 @@
     "Runs the whole service on 1 repeatable path",
     "Takes each client from first intake to proof the work landed"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-018.svg",
    "accent": "#1E170D"
   },
@@ -150,7 +150,7 @@
     "Turns what your experts know into courses",
     "Gives the team training it can take"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-012.svg",
    "accent": "#1E170D"
   },
@@ -176,7 +176,7 @@
     "Runs the digital side of the company by routine",
     "Keeps the tech stack governed by written procedures"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-013.svg",
    "accent": "#1E170D"
   },
@@ -199,9 +199,9 @@
    "story": "Million Dollar Leap OS shapes an offer and the funnel that leads to a sale. The result: a customer can say yes to something clear.",
    "impacts": [
     "Shapes an offer a customer can say yes to",
-    "Builds the funnel that leads to the first sale"
+    "Builds the funnel that leads to the opening sale"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-005.svg",
    "accent": "#012D4F"
   },
@@ -227,7 +227,7 @@
     "Reuses each piece across channels",
     "Keeps marketing moving without relying on 1 person"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-002.svg",
    "accent": "#1E170D"
   },
@@ -253,7 +253,7 @@
     "Gives every piece of work a named owner",
     "Moves work out of meetings and into delivery"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-008.svg",
    "accent": "#2A2939"
   },
@@ -279,7 +279,7 @@
     "Builds tiers and frames the value clearly",
     "Tests every price against 5 ethical gates"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-009.svg",
    "accent": "#1E170D"
   },
@@ -305,7 +305,7 @@
     "Rolls tools out in steps your team can follow",
     "Sets tools up ready for AI agents"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-014.svg",
    "accent": "#1E170D"
   },
@@ -333,7 +333,7 @@
     "Scales revenue, distribution, team and brand",
     "Picks up where the foundation stages finish"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-007.svg",
    "accent": "#1E170D"
   },
@@ -358,7 +358,7 @@
     "Turns books, notes and know-how into frameworks",
     "Makes your know-how usable by other people"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-010.svg",
    "accent": "#1E170D"
   },
@@ -386,7 +386,7 @@
     "Moves from foundation to positioning, identity and expression",
     "Draws on 9 source frameworks"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-011.svg",
    "accent": "#2A2939"
   },
@@ -412,7 +412,7 @@
     "Checks Riba first, a gate nothing overrides",
     "Gives a pass, fail or escalate verdict"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-005.svg",
    "accent": "#1E170D"
   },
@@ -437,7 +437,7 @@
     "Stops one area growing at another's cost",
     "Covers people, capacity, finance and process"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-024.svg",
    "accent": "#322A1F"
   },
@@ -459,7 +459,7 @@
     "Maps the path from first awareness to community",
     "Keeps the stages in order, each built on the last"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-027.svg",
    "accent": "#4D1517"
   },
@@ -485,7 +485,7 @@
     "Stops one strong area hiding a weak one",
     "Weights facets into one composite with a floor"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-009.svg",
    "accent": "#1E170D"
   },
@@ -512,7 +512,7 @@
     "Traces each claim to its origin and checks sources",
     "Gives a verdict with its chain of reasoning"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-006.svg",
    "accent": "#2A2939"
   },
@@ -533,10 +533,10 @@
    "status": "Live",
    "story": "Flow Gears describes how 1 person handles work in 4 gears: capture, plan, do, review. Each gear has its own sub-gears.",
    "impacts": [
-    "Shows how 1 person handles work in 4 gears",
-    "Moves work through capture, plan, do and review"
+    "Moves your work through capture, plan, do and review",
+    "Splits each of the 4 gears into smaller sub-gears"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-026.svg",
    "accent": "#2A2939"
   },
@@ -564,7 +564,7 @@
     "Covers finance, brand, operations, founder health and Maqasid",
     "Stops one weak area hiding behind a strong total"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-004.svg",
    "accent": "#322A1F"
   },
@@ -590,7 +590,7 @@
     "Adds them as inputs to facet scores",
     "Sharpens the starting picture"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-010.svg",
    "accent": "#4D1517"
   },
@@ -616,7 +616,7 @@
     "Flags Riba, Gharar and Maysir risks",
     "Flags exposure only; it issues no rulings"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-012.svg",
    "accent": "#1E170D"
   },
@@ -640,7 +640,7 @@
     "Names the 7 stages a company matures through",
     "Sizes each kind of help to the stage"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-025.svg",
    "accent": "#4D1517"
   },
@@ -663,7 +663,7 @@
     "Breaks strategy into 5 levels, down to the task",
     "Ends busy work with no strategic purpose"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-023.svg",
    "accent": "#2A2939"
   },
@@ -686,9 +686,9 @@
    "impacts": [
     "Sets a tool up in 7 steps to fit your team",
     "Designs boards, dashboards and fields before rollout",
-    "Checks what the tool can really do first"
+    "Checks what the tool can really do, before design"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-016.svg",
    "accent": "#2A2939"
   },
@@ -716,7 +716,7 @@
     "Turns missing customer proof into the next test",
     "Routes each venture to the right sister system"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-018.svg",
    "accent": "#001E15"
   },
@@ -742,7 +742,7 @@
     "Fixes your brand voice once",
     "Lets the tone shift by context, with set dials"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-031.svg",
    "accent": "#2A2939"
   },
@@ -766,7 +766,7 @@
     "Links a brand's character to its sources and purpose",
     "Gives brand, content and pricing work one reference"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-001.svg",
    "accent": "#322A1F"
   },
@@ -789,7 +789,7 @@
     "Feeds results back into the next piece",
     "Ends one-and-done content"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-003.svg",
    "accent": "#013427"
   },
@@ -814,7 +814,7 @@
     "Sorts each by what it does for the reader",
     "Screens every item for ethical (Tayyab) persuasion"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-012.svg",
    "accent": "#001E15"
   },
@@ -839,7 +839,7 @@
     "Combines self-report with hard evidence per facet",
     "Weights your view by how well you read yourself"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-007.svg",
    "accent": "#1E170D"
   },
@@ -866,7 +866,7 @@
     "Lets a writer pick a device on purpose",
     "Makes device use countable in audits"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-016.svg",
    "accent": "#19A07E"
   },
@@ -892,7 +892,7 @@
     "Asks 5 short questions, then checks after the audit",
     "Sets how much your self-rating counts"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-008.svg",
    "accent": "#4D1517"
   },
@@ -917,7 +917,7 @@
     "Shows if you rate yourself high, low or about right",
     "Sorts the gap into 1 of 4 patterns"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-010.svg",
    "accent": "#1E170D"
   },
@@ -945,7 +945,7 @@
     "Hands every later step the same starting brief",
     "Stops each system re-asking the founder"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-017.svg",
    "accent": "#1E170D"
   },
@@ -970,7 +970,7 @@
     "Tests if the jump from Now to Vision is realistic",
     "Sets targets on 4 horizons, quarter to 5 years"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-009.svg",
    "accent": "#012D4F"
   },
@@ -995,7 +995,7 @@
     "Marks the too-cheap and too-expensive edges",
     "Flags how confident each price reading is"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-004.svg",
    "accent": "#013427"
   }
