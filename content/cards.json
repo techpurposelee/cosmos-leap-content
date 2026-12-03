@@ -1177,8 +1177,8 @@
    "accent": "#322A1F",
    "accent_source": "12_Node_Sets",
    "story": "",
-   "story_status": "draft",
-   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "story_status": "approved",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ approved 03-12-26)",
    "impacts": [
     "Asks one question per role: were its dues given",
     "Places each role in 1 of 5 zones per cycle",
@@ -1205,8 +1205,8 @@
    "accent": "#322A1F",
    "accent_source": "12_Node_Sets",
    "story": "",
-   "story_status": "draft",
-   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "story_status": "approved",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ approved 03-12-26)",
    "impacts": [
     "Gives every shade a fixed meaning across 7 slots",
     "Lets each brand bind its own hex values",
@@ -1236,8 +1236,8 @@
    "accent": "#1E170D",
    "accent_source": "neutral container tone",
    "story": "",
-   "story_status": "draft",
-   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "story_status": "approved",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ approved 03-12-26)",
    "impacts": [
     "Compares the venture with the founder's intention charter",
     "Checks at every phase change, before the next phase",
@@ -1265,8 +1265,8 @@
    "accent": "#012D4F",
    "accent_source": "12_Node_Sets",
    "story": "",
-   "story_status": "draft",
-   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "story_status": "approved",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ approved 03-12-26)",
    "impacts": [
     "Fixes the object types and fields in your notes",
     "Binds each label to a shared code",
@@ -1292,8 +1292,8 @@
    "accent": "#2A2939",
    "accent_source": "12_Node_Sets",
    "story": "",
-   "story_status": "draft",
-   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "story_status": "approved",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ approved 03-12-26)",
    "impacts": [
     "Builds modular kits before any integration",
     "Surfaces architecture calls and collects confirmations",
@@ -1320,8 +1320,8 @@
    "accent": "#2B0D0D",
    "accent_source": "12_Node_Sets",
    "story": "",
-   "story_status": "draft",
-   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "story_status": "approved",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ approved 03-12-26)",
    "impacts": [
     "Replaces number grades with 5 developmental stages",
     "Stages each dimension and cycle, never the person",
@@ -1349,8 +1349,8 @@
    "accent": "#1E170D",
    "accent_source": "neutral container tone",
    "story": "",
-   "story_status": "draft",
-   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "story_status": "approved",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ approved 03-12-26)",
    "impacts": [
     "Maps who needs which tool by designation",
     "Gives each role its own learning path",
@@ -1377,8 +1377,8 @@
    "accent": "#2A2939",
    "accent_source": "12_Node_Sets",
    "story": "",
-   "story_status": "draft",
-   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "story_status": "approved",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ approved 03-12-26)",
    "impacts": [
     "Checks work on 4 dimensions before a client sees it",
     "Requires all 4 to pass to clear the gate",
@@ -1405,8 +1405,8 @@
    "accent": "#1E170D",
    "accent_source": "neutral; no Registry code (site lifecycle: live)",
    "story": "",
-   "story_status": "draft",
-   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ to approve)",
+   "story_status": "approved",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves, Registry v6.54 Steps/Phases (Claude 03-12-26; KZ approved 03-12-26)",
    "impacts": [
     "Defines work at 4 altitudes, from strategy to SOP",
     "Uses the same altitudes in every function",
@@ -1426,6 +1426,61 @@
      "Right-level fix"
     ],
     "sits": "Used by OS-008"
+   }
+  },
+  "growth-readiness-score": {
+   "status": "Live",
+   "accent": "#1E170D",
+   "accent_source": "neutral; no Registry code (KZ: Live 03-12-26)",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves; status Live per KZ 03-12-26 (Claude 03-12-26; KZ to approve bullets)",
+   "impacts": [
+    "Records how systemised each function is at the start",
+    "Freezes that baseline so it is never re-based",
+    "Stops goalposts moving as the business grows"
+   ],
+   "flow": {
+    "in": [
+     "Each function"
+    ],
+    "steps": [
+     "Assess",
+     "Score",
+     "Freeze"
+    ],
+    "out": [
+     "Fixed baseline"
+    ],
+    "sits": "Feeds OES"
+   }
+  },
+  "operational-effectiveness-score": {
+   "status": "Live",
+   "accent": "#1E170D",
+   "accent_source": "neutral; no Registry code (KZ: Live 03-12-26)",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves; status Live per KZ 03-12-26 (Claude 03-12-26; KZ to approve bullets)",
+   "impacts": [
+    "Scores improvement every quarter against a frozen baseline",
+    "Uses the same functions and dimensions each time",
+    "Gives progress claims a stable scoreboard"
+   ],
+   "flow": {
+    "in": [
+     "GRS baseline",
+     "Quarter results"
+    ],
+    "steps": [
+     "Re-score",
+     "Compare",
+     "Report"
+    ],
+    "out": [
+     "Quarterly scoreboard"
+    ],
+    "sits": "Reads GRS"
    }
   }
  },

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "card_spec": "card-spec.md",
- "generated": "2026-12-03T16:16:34Z",
+ "generated": "2026-12-03T16:27:42Z",
  "rule": "public catalogue: only items described publicly are counted",
  "source": "https://leapcode.consulting/frameworks/",
  "counts": {
@@ -14,7 +14,7 @@
    "display": "15+"
   },
   "models": {
-   "count": 16,
+   "count": 18,
    "display": "10+"
   },
   "building_blocks": {
@@ -1094,7 +1094,7 @@
     "Places each role in 1 of 5 zones per cycle",
     "Replaces 1–10 bands that invite averaging"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-015.svg",
    "accent": "#322A1F"
   },
@@ -1118,7 +1118,7 @@
     "Lets each brand bind its own hex values",
     "Ends decorative use with no meaning behind it"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-008.svg",
    "accent": "#322A1F"
   },
@@ -1142,7 +1142,7 @@
     "Checks at every phase change, before the next phase",
     "Names drift early, on 5 axes"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-033.svg",
    "accent": "#1E170D"
   },
@@ -1166,7 +1166,7 @@
     "Binds each label to a shared code",
     "Lets any system read the same knowledge"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-023.svg",
    "accent": "#012D4F"
   },
@@ -1190,7 +1190,7 @@
     "Surfaces architecture calls and collects confirmations",
     "Ends monolith-first builds"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-002.svg",
    "accent": "#2A2939"
   },
@@ -1214,7 +1214,7 @@
     "Stages each dimension and cycle, never the person",
     "Separates capability from a person's worth"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/F-017.svg",
    "accent": "#2B0D0D"
   },
@@ -1238,7 +1238,7 @@
     "Gives each role its own learning path",
     "Measures real adoption, not just setup"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-017.svg",
    "accent": "#1E170D"
   },
@@ -1262,7 +1262,7 @@
     "Requires all 4 to pass to clear the gate",
     "Returns pass, revise or escalate per dimension"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/M-005.svg",
    "accent": "#2A2939"
   },
@@ -1286,8 +1286,56 @@
     "Uses the same altitudes in every function",
     "Fixes a problem at the right altitude"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/process-layers-model.svg",
+   "accent": "#1E170D"
+  },
+  {
+   "code": "",
+   "slug": "growth-readiness-score",
+   "kind": "model",
+   "name": "Growth Readiness Score",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Baseline of how systemised each function is at engagement start, frozen and never re-based.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Live",
+   "story": "",
+   "impacts": [
+    "Records how systemised each function is at the start",
+    "Freezes that baseline so it is never re-based",
+    "Stops goalposts moving as the business grows"
+   ],
+   "story_status": "draft",
+   "cover": "covers/growth-readiness-score.svg",
+   "accent": "#1E170D"
+  },
+  {
+   "code": "",
+   "slug": "operational-effectiveness-score",
+   "kind": "model",
+   "name": "Operational Effectiveness Score",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Quarterly scoreboard of improvement against the frozen GRS baseline, using the same functions and dimensions.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Live",
+   "story": "",
+   "impacts": [
+    "Scores improvement every quarter against a frozen baseline",
+    "Uses the same functions and dimensions each time",
+    "Gives progress claims a stable scoreboard"
+   ],
+   "story_status": "draft",
+   "cover": "covers/operational-effectiveness-score.svg",
    "accent": "#1E170D"
   }
  ],

@@ -172,6 +172,34 @@
    "tags": [],
    "adapted_from": "",
    "url": ""
+  },
+  {
+   "code": "",
+   "slug": "growth-readiness-score",
+   "kind": "model",
+   "name": "Growth Readiness Score",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Baseline of how systemised each function is at engagement start, frozen and never re-based.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": ""
+  },
+  {
+   "code": "",
+   "slug": "operational-effectiveness-score",
+   "kind": "model",
+   "name": "Operational Effectiveness Score",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Quarterly scoreboard of improvement against the frozen GRS baseline, using the same functions and dimensions.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": ""
   }
  ]
 }
