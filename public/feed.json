@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "card_spec": "card-spec.md",
- "generated": "2026-12-03T13:37:45Z",
+ "generated": "2026-12-03T13:52:52Z",
  "rule": "public catalogue: only items described publicly are counted",
  "source": "https://leapcode.consulting/frameworks/",
  "counts": {
@@ -1019,7 +1019,7 @@
     "Finds effects that cross from one tax to another",
     "Ends tax handled one domain at a time"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/OS-016.svg",
    "accent": "#1E170D"
   },
@@ -1044,7 +1044,7 @@
     "Maps any organisation into 4 pillars: CEO, Offer, Client, Base",
     "Shows where each piece of work belongs at the top level"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/organisational-pillar-model.svg",
    "accent": "#1E170D"
   },
@@ -1070,7 +1070,7 @@
     "Gives every function its own CIN code",
     "Gives each piece of work one clear owner"
    ],
-   "story_status": "draft",
+   "story_status": "approved",
    "cover": "covers/organisational-functions-model.svg",
    "accent": "#1E170D"
   }

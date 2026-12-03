@@ -1093,7 +1093,7 @@
    "accent": "#1E170D",
    "accent_source": "neutral container tone",
    "story": "",
-   "story_status": "draft",
+   "story_status": "approved",
    "story_sources": "kamranzahid.me seed one_line + problem_it_solves (Claude 03-12-26; KZ to approve) · status Registry 02",
    "impacts": [
     "Covers income tax, sales tax, customs and withholding together",
@@ -1123,7 +1123,7 @@
    "accent": "#1E170D",
    "accent_source": "neutral; no Registry code (site lifecycle: live)",
    "story": "",
-   "story_status": "draft",
+   "story_status": "approved",
    "story_sources": "kamranzahid.me seed one_line + problem_it_solves (Claude 03-12-26; KZ to approve)",
    "impacts": [
     "Maps any organisation into 4 pillars: CEO, Offer, Client, Base",
@@ -1150,7 +1150,7 @@
    "accent": "#1E170D",
    "accent_source": "neutral; no Registry code (site lifecycle: live)",
    "story": "",
-   "story_status": "draft",
+   "story_status": "approved",
    "story_sources": "kamranzahid.me seed one_line + problem_it_solves (Claude 03-12-26; KZ to approve)",
    "impacts": [
     "Names the business functions under each of the 4 pillars",
