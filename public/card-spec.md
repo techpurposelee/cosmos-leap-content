@@ -16,7 +16,7 @@ their order and the status language are fixed here. Data: `feed.json` → `catal
 | 2 | Status (top right, over the cover) | `status` | Icon + word, colour on the icon only, never colour alone. |
 | 3 | Name (heading, links to the page) | `name`, `url` | As written in the feed (keep ™). |
 | 4 | Impacts | `impacts` | 2–3 bullets, each the result it creates; verb first, ≤ 12 words, never the system's name. Same draft/approved rule as `story`. Fallback: `story`, then `what_it_does`. |
-| 5 | Building blocks (bottom left) | `building_blocks` | Brick pictogram + "120 building blocks" + small "the parts it is built from"; hide when null. |
+| 5 | Building blocks (bottom left) | `building_blocks` | Brick pictogram + "120 building blocks"; hide when null. (v1.2: the "the parts it is built from" line was dropped, KZ 03-12-26.) |
 | 6 | Kind (bottom right) | `kind` | Pictogram + word: `operating_system` → layers + **OS** · `framework` → frame + **Framework** · `model` → linked nodes + **Model**. Pictograms: `cl-card.js` ICON (Registry has no kind-level icon yet; proposal pending KZ). |
 
 ## Status language (Registry 20_Colour_Philosophy R11, the {ps} register)
@@ -39,7 +39,7 @@ Status never borrows a viewport (brand) colour, and a brand colour never signals
   <ul class="cl-card__impacts"><li>Sets up how the company is built before it grows</li>…</ul>
   <div class="cl-card__foot">
     <p class="cl-card__blocks"><svg class="cl-card__icon" aria-hidden="true">…bricks…</svg>
-      <span><strong>120 building blocks</strong><small>the parts it is built from</small></span></p>
+      <strong>120 building blocks</strong></p>
     <p class="cl-card__kind"><svg class="cl-card__icon" aria-hidden="true">…layers…</svg>OS</p>
   </div>
 </article>
@@ -47,6 +47,9 @@ Status never borrows a viewport (brand) colour, and a brand colour never signals
 
 The whole card is clickable through the name link (stretched link); there is only one link per card. The heading level
 may change to fit the page outline.
+
+## Look v1.2 (KZ 03-12-26)
+Light grey edges and rules (`--cl-line`, default #DAD5CC) so the text leads; rounded card (`--cl-radius`, default 16px); status and kind labels are pills.
 
 ## Theming: five custom properties
 

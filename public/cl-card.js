@@ -100,9 +100,7 @@ class ClSystemCard extends HTMLElement {
     if (Number.isInteger(item.building_blocks)) {
       const n = item.building_blocks;
       const b = el('p', 'cl-card__blocks');
-      const txt = el('span', null);
-      txt.append(el('strong', null, n + (n === 1 ? ' building block' : ' building blocks')), el('small', null, 'the parts it is built from'));
-      b.append(icon('bricks'), txt);
+      b.append(icon('bricks'), el('strong', null, n + (n === 1 ? ' building block' : ' building blocks')));
       foot.append(b);
     }
     if (KIND[item.kind]) {

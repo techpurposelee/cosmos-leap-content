@@ -1,4 +1,4 @@
-"""Covers v2 (KZ, 02-12-26): a picture of what the system does, not an abstract graph.
+"""Covers v2 (KZ, 02-12-26; layout v1.2 03-12-26: IN top left, big centre, OUT bottom right, L arrows): a picture of what the system does, not an abstract graph.
 Scene, 640x360: what comes IN (left chips) -> the system with its steps (centre tile, accent colour, kind pictogram)
 -> what comes OUT (right chips); a bottom strip says where it sits ("Inside OS-009"). Data: content/cards.json `flow`.
 Brand-neutral: never the system's name, aria-hidden, no script, no external refs, each file < 8 KB, deterministic.
@@ -29,6 +29,14 @@ def lum(hexc: str) -> float:
     return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b)
 
 
+def tx(x, y, s, size, fill=INK, weight=400, anchor="start", ls=0):
+    """Text at an exact size (no auto-shrink)."""
+    s = str(s)
+    assert not BANNED.search(s), s
+    extra = f' letter-spacing="{ls}"' if ls else ""
+    return f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{fill}" text-anchor="{anchor}"{extra}>{escape(s)}</text>'
+
+
 def t(x, y, s, size=13, fill=INK, weight=400, anchor="start", ls=0):
     s = str(s)
     assert not BANNED.search(s), s
@@ -38,45 +46,64 @@ def t(x, y, s, size=13, fill=INK, weight=400, anchor="start", ls=0):
     return f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" fill="{fill}" text-anchor="{anchor}"{extra}>{escape(s)}</text>'
 
 
-def chips(x, labels, stroke, fill, head):
-    n = len(labels[:3])
-    y0 = 160 - (n * 50 - 10) / 2
-    out = [t(x + 4, y0 - 12, head, 12, INK, 700, ls=2)]
-    for k, lab in enumerate(labels[:3]):
-        y = y0 + k * 50
-        out.append(f'<rect x="{x}" y="{y:.0f}" width="158" height="40" rx="20" fill="{fill}" stroke="{stroke}" stroke-width="2.5"/>')
-        out.append(t(x + 79, y + 26, lab, 15, anchor="middle", weight=700))
-    return out
+def chip(x, y, label, stroke):
+    """One input/output pill; width follows the text. Returns (svg, width)."""
+    n = len(label)
+    size = 17 if n <= 12 else 15 if n <= 15 else 13 if n <= 18 else 12
+    w = min(176, round(28 + n * 0.58 * size))
+    if x < 0:  # negative x = right-align the pill to that edge
+        x = -x - w
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="36" rx="18" fill="#FFFFFF" stroke="{stroke}" stroke-width="2.5"/>'
+            + tx(x + w / 2, y + 24, label, size, anchor="middle", weight=700)), w
 
 
-def arrow(x1, x2, colour):
-    return (f'<path d="M{x1} 160H{x2 - 8}" stroke="{colour}" stroke-width="3" stroke-dasharray="6 5"/>'
-            f'<path d="m{x2 - 11} 152 10 8-10 8" fill="none" stroke="{colour}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>')
+def head(x, y, d, colour):
+    """Arrowhead at (x, y) pointing right (d='r') or down (d='d')."""
+    pts = f"M{x - 9} {y - 8}l9 8-9 8" if d == "r" else f"M{x - 8} {y - 9}l8 9 8-9"
+    return f'<path d="{pts}" fill="none" stroke="{colour}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'
 
 
 def cover(code: str, kind: str, accent: str, flow: dict) -> str:
+    """v1.2 layout (KZ 03-12-26): IN top left -> L arrow -> big centre tile -> L arrow -> OUT bottom right.
+    The top-right corner stays clear for the card's status badge."""
     on = "#FFFFFF" if lum(accent) < 0.35 else INK
+    edge = accent if lum(accent) < 0.6 else INK
     steps = flow["steps"]
-    shown = steps if len(steps) <= 5 else steps[:4]
-    tile_h = 70 + len(shown) * 30 + (26 if len(steps) > 5 else 0)
-    ty = 160 - tile_h / 2
+    assert len(steps) <= 8, (code, "max 8 steps in the tile")
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" aria-hidden="true" font-family="{FONT}">',
          '<rect width="640" height="360" fill="#FAF7F2"/>',
          f'<rect width="640" height="360" fill="{accent}" opacity=".07"/>']
-    p += chips(12, flow["in"], INK, "#FFFFFF", "IN")
-    p.append(arrow(172, 210, INK))
-    p.append(f'<rect x="212" y="{ty:.0f}" width="216" height="{tile_h:.0f}" rx="14" fill="{accent}"/>')
-    p.append(f'<g transform="translate(228 {ty + 14:.0f}) scale(1.4)" fill="none" stroke="{on}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{KIND_ICON[kind]}</g>')
-    p.append(t(264, ty + 34, f"{len(steps)} {'stage' if kind != 'model' else 'part'}{'s' if len(steps) != 1 else ''}".upper(), 11, on, 700, ls=1.5))
-    for k, s in enumerate(shown):
-        y = ty + 72 + k * 30
-        p.append(f'<circle cx="240" cy="{y - 5:.0f}" r="11" fill="none" stroke="{on}" stroke-width="1.8"/>')
-        p.append(t(240, y, k + 1, 12, on, 700, "middle"))
-        p.append(t(260, y, s, 16, on, 700))
-    if len(steps) > 5:
-        p.append(t(260, ty + 72 + len(shown) * 30, f"+ {len(steps) - 4} more", 14, on, 400))
-    p.append(arrow(430, 468, accent if lum(accent) < 0.6 else INK))
-    p += chips(470, flow["out"], accent if lum(accent) < 0.6 else INK, "#FFFFFF", "OUT")
+    # IN: one row of pills at the top left, then an L arrow down and into the tile.
+    p.append(t(14, 37, "IN", 12, INK, 700, ls=2))
+    x = 44
+    for lab in flow["in"][:3]:
+        svg, w = chip(x, 12, lab, INK)
+        p.append(svg)
+        x += w + 10
+    assert x < 470, (code, "IN row runs under the status badge")
+    p.append(f'<path d="M24 52V190H58" fill="none" stroke="{INK}" stroke-width="3" stroke-dasharray="6 5"/>' + head(62, 190, "r", INK))
+    # Centre tile: the system and its steps, as large as the frame allows.
+    p.append(f'<rect x="66" y="64" width="374" height="238" rx="18" fill="{accent}"/>')
+    p.append(f'<g transform="translate(86 80) scale(1.5)" fill="none" stroke="{on}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{KIND_ICON[kind]}</g>')
+    p.append(t(124, 101, f"{len(steps)} {'stage' if kind != 'model' else 'part'}{'s' if len(steps) != 1 else ''}".upper(), 13, on, 700, ls=1.5))
+    two = len(steps) > 4
+    rows = (len(steps) + 1) // 2 if two else len(steps)
+    step_h, size = (36, 16) if two else (42, 23)
+    y0 = 122 + (172 - rows * step_h) / 2 + step_h * 0.62
+    for k, s in enumerate(steps):
+        col, row = (k // rows, k % rows) if two else (0, k)
+        cx, y = 100 + col * 172, y0 + row * step_h
+        p.append(f'<circle cx="{cx}" cy="{y - 6:.0f}" r="13" fill="none" stroke="{on}" stroke-width="2"/>')
+        p.append(t(cx, y - 1, k + 1, 13, on, 700, "middle"))
+        p.append(tx(cx + 22, y, s, size if len(s) <= 13 or two else 20, on, 700))
+    # OUT: pills stacked at the bottom right, reached by an L arrow from the tile.
+    outs = flow["out"][:3]
+    top = 300 - len(outs) * 44 + 8
+    p.append(f'<path d="M442 112H560V{top - 30}" fill="none" stroke="{edge}" stroke-width="3" stroke-dasharray="6 5"/>' + head(560, top - 26, "d", edge))
+    p.append(t(628, top - 8, "OUT", 12, INK, 700, "end", ls=2))
+    for k, lab in enumerate(outs):
+        svg, _ = chip(-628, top + k * 44, lab, edge)
+        p.append(svg)
     p.append(f'<rect y="314" width="640" height="46" fill="{INK}"/>')
     p.append(f'<g transform="translate(20 325) scale(1.2)" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{KIND_ICON[kind]}</g>')
     strip = KIND_WORD[kind] + (f"  ·  {flow['sits']}" if flow.get("sits") else "")

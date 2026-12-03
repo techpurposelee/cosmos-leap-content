@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "card_spec": "card-spec.md",
- "generated": "2026-12-03T13:31:31Z",
+ "generated": "2026-12-03T13:37:45Z",
  "rule": "public catalogue: only items described publicly are counted",
  "source": "https://leapcode.consulting/frameworks/",
  "counts": {
