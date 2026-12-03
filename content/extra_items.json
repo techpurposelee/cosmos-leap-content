@@ -1,0 +1,14 @@
+{
+ "note": "Systems that are public on kamranzahid.me but not on leapcode.consulting/frameworks/ (KZ, 03-12-26). sync_catalogue.py never touches this file. Text from kamranzahid.me seed/systems/*.md; OS-016 status from the Registry. The two models have no Registry M- code yet (open question to KZ), so they key on slug.",
+ "items": [
+  {"code": "OS-016", "slug": "pakistan-tax-os", "kind": "operating_system", "name": "Pakistan Tax OS", "icon": "", "building_blocks": null,
+   "what_it_does": "Pakistan tax-domain method covering income tax, sales tax, customs and withholding, with cross-domain optimisation.",
+   "where_used": "", "works_with": [], "tags": [], "adapted_from": "", "url": ""},
+  {"code": "", "slug": "organisational-pillar-model", "kind": "model", "name": "Organisational Pillar Model", "icon": "", "building_blocks": null,
+   "what_it_does": "Four pillars — CEO, Offer, Client, Base — as the top-level map of any organisation.",
+   "where_used": "", "works_with": ["Organisational Functions Model"], "tags": [], "adapted_from": "", "url": ""},
+  {"code": "", "slug": "organisational-functions-model", "kind": "model", "name": "Organisational Functions Model", "icon": "", "building_blocks": null,
+   "what_it_does": "Named business functions under the four pillars, each with a CIN code, so every piece of work has one home.",
+   "where_used": "", "works_with": ["Organisational Pillar Model"], "tags": [], "adapted_from": "", "url": ""}
+ ]
+}

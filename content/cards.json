@@ -1087,7 +1087,91 @@
     ],
     "sits": "Inside OS-009"
    }
+  },
+  "OS-016": {
+   "status": "Concept",
+   "accent": "#1E170D",
+   "accent_source": "neutral container tone",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves (Claude 03-12-26; KZ to approve) · status Registry 02",
+   "impacts": [
+    "Covers income tax, sales tax, customs and withholding together",
+    "Finds effects that cross from one tax to another",
+    "Ends tax handled one domain at a time"
+   ],
+   "flow": {
+    "in": [
+     "Income & sales tax",
+     "Customs & WHT"
+    ],
+    "steps": [
+     "Income tax",
+     "Sales tax",
+     "Customs",
+     "Withholding",
+     "Cross-domain"
+    ],
+    "out": [
+     "Cross-domain plan"
+    ],
+    "sits": ""
+   }
+  },
+  "organisational-pillar-model": {
+   "status": "Live",
+   "accent": "#1E170D",
+   "accent_source": "neutral; no Registry code (site lifecycle: live)",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves (Claude 03-12-26; KZ to approve)",
+   "impacts": [
+    "Maps any organisation into 4 pillars: CEO, Offer, Client, Base",
+    "Shows where each piece of work belongs at the top level"
+   ],
+   "flow": {
+    "in": [
+     "Any organisation"
+    ],
+    "steps": [
+     "CEO",
+     "Offer",
+     "Client",
+     "Base"
+    ],
+    "out": [
+     "Top-level map"
+    ],
+    "sits": "Parent of the Functions Model"
+   }
+  },
+  "organisational-functions-model": {
+   "status": "Live",
+   "accent": "#1E170D",
+   "accent_source": "neutral; no Registry code (site lifecycle: live)",
+   "story": "",
+   "story_status": "draft",
+   "story_sources": "kamranzahid.me seed one_line + problem_it_solves (Claude 03-12-26; KZ to approve)",
+   "impacts": [
+    "Names the business functions under each of the 4 pillars",
+    "Gives every function its own CIN code",
+    "Gives each piece of work one clear owner"
+   ],
+   "flow": {
+    "in": [
+     "Piece of work"
+    ],
+    "steps": [
+     "Pillar",
+     "Function",
+     "CIN code"
+    ],
+    "out": [
+     "One home"
+    ],
+    "sits": "Under the Pillar Model"
+   }
   }
  },
- "registry": "Cosmos_Leap_Registry_v6_52.xlsx"
+ "registry": "Cosmos_Leap_Registry_v6_53.xlsx"
 }

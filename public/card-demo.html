@@ -8,5 +8,5 @@
 <div class="grid" id="g"></div>
 <script type="module">
 const f = await (await fetch('feed.json')).json();
-for (const i of f.catalogue) { const c = document.createElement('cl-system-card'); c.setAttribute('code', i.code); c.setAttribute('drafts', ''); document.getElementById('g').append(c); }
+for (const i of f.catalogue) { const c = document.createElement('cl-system-card'); c.setAttribute('code', i.code || i.slug); c.setAttribute('drafts', ''); document.getElementById('g').append(c); }
 </script></body></html>

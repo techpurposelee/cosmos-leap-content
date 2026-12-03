@@ -52,6 +52,7 @@ def main():
     path = registry_path()
     status, accent = read_registry(path)
     items = json.loads((ROOT / "content/catalogue.json").read_text(encoding="utf-8"))["items"]
+    items += [i for i in json.loads((ROOT / "content/extra_items.json").read_text(encoding="utf-8"))["items"] if i.get("code")]  # codeless extras keep their cards.json status
     cards_path = ROOT / "content/cards.json"
     cards = json.loads(cards_path.read_text(encoding="utf-8")) if cards_path.exists() else {"items": {}}
     if CHECK:

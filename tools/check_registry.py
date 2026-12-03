@@ -14,6 +14,7 @@ def main():
     z = zipfile.ZipFile(path)
     text = " ".join(z.read(n).decode("utf-8", "ignore") for n in z.namelist() if n.startswith("xl/") and n.endswith(".xml"))
     items = json.loads((ROOT / "content/catalogue.json").read_text(encoding="utf-8"))["items"]
+    items += [i for i in json.loads((ROOT / "content/extra_items.json").read_text(encoding="utf-8"))["items"] if i.get("code")]
     missing = [i["code"] for i in items if not re.search(r"(?<![\w-])" + re.escape(i["code"]) + r"(?![\w])", text)]
     print(os.path.basename(path), "| public codes", len(items), "| missing in Registry:", missing or "none")
     status = subprocess.run(["python3", str(ROOT / "tools/sync_status.py"), "--check", path]).returncode

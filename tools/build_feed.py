@@ -15,15 +15,17 @@ def main():
     ven = json.loads((ROOT / "content/ventures.json").read_text(encoding="utf-8"))
     cards = json.loads((ROOT / "content/cards.json").read_text(encoding="utf-8"))["items"]
     items = []
-    for i in cat["items"]:
-        c = cards.get(i["code"])
-        assert c and c.get("status") in STATUSES, f"{i['code']}: card status missing or unknown (run tools/sync_status.py)"
-        assert c.get("story_status") in ("draft", "approved"), f"{i['code']}: story_status must be draft or approved"
-        assert 2 <= len(c.get("impacts", [])) <= 3 and all(isinstance(b, str) and b for b in c["impacts"]), f"{i['code']}: impacts must be 2-3 strings"
-        webp = ROOT / "public/covers" / f"{i['code']}.webp"
-        svg = ROOT / "public/covers" / f"{i['code']}.svg"
-        assert webp.exists() or svg.exists(), f"{i['code']}: no cover (run tools/build_covers.py)"
-        cover = f"covers/{i['code']}.webp" if webp.exists() else f"covers/{i['code']}.svg"
+    # extra_items.json: public on kamranzahid.me, not on the LeapCode page; codeless items key on slug (KZ, 03-12-26).
+    for i in cat["items"] + json.loads((ROOT / "content/extra_items.json").read_text(encoding="utf-8"))["items"]:
+        key = i.get("code") or i["slug"]
+        c = cards.get(key)
+        assert c and c.get("status") in STATUSES, f"{key}: card status missing or unknown (run tools/sync_status.py)"
+        assert c.get("story_status") in ("draft", "approved"), f"{key}: story_status must be draft or approved"
+        assert 2 <= len(c.get("impacts", [])) <= 3 and all(isinstance(b, str) and b for b in c["impacts"]), f"{key}: impacts must be 2-3 strings"
+        webp = ROOT / "public/covers" / f"{key}.webp"
+        svg = ROOT / "public/covers" / f"{key}.svg"
+        assert webp.exists() or svg.exists(), f"{key}: no cover (run tools/build_covers.py)"
+        cover = f"covers/{key}.webp" if webp.exists() else f"covers/{key}.svg"
         items.append({**i, "status": c["status"], "story": c.get("story", ""), "impacts": c.get("impacts", []), "story_status": c["story_status"], "cover": cover, "accent": c["accent"]})
     kinds = {"operating_systems": "operating_system", "frameworks": "framework", "models": "model"}
     counts = {k: {"count": sum(1 for i in items if i["kind"] == v), "display": cat["stated"].get(k, "")} for k, v in kinds.items()}

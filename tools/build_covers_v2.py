@@ -81,14 +81,16 @@ def cover(code: str, kind: str, accent: str, flow: dict) -> str:
     p.append(f'<g transform="translate(20 325) scale(1.2)" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{KIND_ICON[kind]}</g>')
     strip = KIND_WORD[kind] + (f"  ·  {flow['sits']}" if flow.get("sits") else "")
     p.append(t(54, 343, strip, 16, "#FFFFFF", 700))
-    p.append(t(620, 343, code, 15, "#FFFFFF", 700, "end", ls=1))
+    if re.fullmatch(r"(?:OS|F|M)-\d{3}", code):  # slug-keyed items have no Registry code to show
+        p.append(t(620, 343, code, 15, "#FFFFFF", 700, "end", ls=1))
     p.append("</svg>")
     return "".join(p)
 
 
 def main() -> int:
     cards = json.loads((ROOT / "content/cards.json").read_text())["items"]
-    feed = {i["code"]: i for i in json.loads((ROOT / "public/feed.json").read_text())["catalogue"]}
+    src = json.loads((ROOT / "content/catalogue.json").read_text())["items"] + json.loads((ROOT / "content/extra_items.json").read_text())["items"]
+    feed = {i.get("code") or i["slug"]: i for i in src}
     for code, c in sorted(cards.items()):
         svg = cover(code, feed[code]["kind"], c["accent"], c["flow"])
         name = feed[code]["name"]

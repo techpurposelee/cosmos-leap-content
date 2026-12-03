@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "card_spec": "card-spec.md",
- "generated": "2026-12-03T13:02:48Z",
+ "generated": "2026-12-03T13:31:31Z",
  "rule": "public catalogue: only items described publicly are counted",
  "source": "https://leapcode.consulting/frameworks/",
  "counts": {
   "operating_systems": {
-   "count": 13,
+   "count": 14,
    "display": "13+"
   },
   "frameworks": {
@@ -14,7 +14,7 @@
    "display": "15+"
   },
   "models": {
-   "count": 10,
+   "count": 12,
    "display": "10+"
   },
   "building_blocks": {
@@ -998,6 +998,81 @@
    "story_status": "approved",
    "cover": "covers/M-004.svg",
    "accent": "#013427"
+  },
+  {
+   "code": "OS-016",
+   "slug": "pakistan-tax-os",
+   "kind": "operating_system",
+   "name": "Pakistan Tax OS",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Pakistan tax-domain method covering income tax, sales tax, customs and withholding, with cross-domain optimisation.",
+   "where_used": "",
+   "works_with": [],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Concept",
+   "story": "",
+   "impacts": [
+    "Covers income tax, sales tax, customs and withholding together",
+    "Finds effects that cross from one tax to another",
+    "Ends tax handled one domain at a time"
+   ],
+   "story_status": "draft",
+   "cover": "covers/OS-016.svg",
+   "accent": "#1E170D"
+  },
+  {
+   "code": "",
+   "slug": "organisational-pillar-model",
+   "kind": "model",
+   "name": "Organisational Pillar Model",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Four pillars — CEO, Offer, Client, Base — as the top-level map of any organisation.",
+   "where_used": "",
+   "works_with": [
+    "Organisational Functions Model"
+   ],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Live",
+   "story": "",
+   "impacts": [
+    "Maps any organisation into 4 pillars: CEO, Offer, Client, Base",
+    "Shows where each piece of work belongs at the top level"
+   ],
+   "story_status": "draft",
+   "cover": "covers/organisational-pillar-model.svg",
+   "accent": "#1E170D"
+  },
+  {
+   "code": "",
+   "slug": "organisational-functions-model",
+   "kind": "model",
+   "name": "Organisational Functions Model",
+   "icon": "",
+   "building_blocks": null,
+   "what_it_does": "Named business functions under the four pillars, each with a CIN code, so every piece of work has one home.",
+   "where_used": "",
+   "works_with": [
+    "Organisational Pillar Model"
+   ],
+   "tags": [],
+   "adapted_from": "",
+   "url": "",
+   "status": "Live",
+   "story": "",
+   "impacts": [
+    "Names the business functions under each of the 4 pillars",
+    "Gives every function its own CIN code",
+    "Gives each piece of work one clear owner"
+   ],
+   "story_status": "draft",
+   "cover": "covers/organisational-functions-model.svg",
+   "accent": "#1E170D"
   }
  ],
  "ventures": [

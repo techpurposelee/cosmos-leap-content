@@ -55,7 +55,7 @@ class ClSystemCard extends HTMLElement {
     const feedUrl = this.getAttribute('feed') || 'feed.json';
     const base = new URL(feedUrl, document.baseURI);
     const feed = await load(base.href);
-    const item = feed && Array.isArray(feed.catalogue) ? feed.catalogue.find((i) => i.code === code) : null;
+    const item = feed && Array.isArray(feed.catalogue) ? feed.catalogue.find((i) => (i.code || i.slug) === code) : null;
     if (!item || !STATUS[item.status]) return;
     const [mark, slug] = STATUS[item.status];
     const card = el('article', 'cl-card');
